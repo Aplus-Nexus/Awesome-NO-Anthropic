@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "awesome-no-anthropic",
+  "compatibility_date": "2026-12-22",
+  "preview_urls": true,
+  "assets": {
+    "directory": "./dist"
+  }
+}

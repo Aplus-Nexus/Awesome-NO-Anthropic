@@ -1,0 +1,31 @@
+---
+import '../styles/global.css';
+const { title = 'Awesome-NO-Anthropic', description = 'Evidence-first cross-layer index of open-source actions and references.', canonical = '/', markdown = '/index.md', jsonLd = null } = Astro.props;
+const siteUrl = (Astro.site?.toString() ?? 'https://awesome-no-anthropic.pages.dev').replace(/\/$/, '');
+const canonicalUrl = new URL(canonical, siteUrl + '/').toString();
+const markdownUrl = new URL(markdown, siteUrl + '/').toString();
+---
+<!doctype html>
+<html lang='en'>
+  <head>
+    <meta charset='UTF-8' />
+    <meta name='viewport' content='width=device-width' />
+    <meta name='description' content={description} />
+    <link rel='alternate' type='text/markdown' href={markdownUrl} />
+    <link rel='canonical' href={canonicalUrl} />
+    {jsonLd && <script type='application/ld+json' set:html={JSON.stringify(jsonLd)} />}
+    <title>{title} · Awesome-NO-Anthropic</title>
+  </head>
+  <body>
+    <header class='site-header'>
+      <div class='shell nav'>
+        <a class='brand' href='/'>AWESOME<span>/</span>NO-ANTHROPIC</a>
+        <nav class='nav-links' aria-label='Primary navigation'><a href='/'>Index</a><a href='/faq'>FAQ</a><a href='/llms.txt'>llms.txt</a></nav>
+      </div>
+    </header>
+    <main><slot /></main>
+    <footer class='footer shell'>
+      <div class='footer-grid'><span>Cross-layer verification index · seed snapshot 2026-12-22</span><span><a href='/robots.txt'>robots.txt</a> · <a href='/sitemap.xml'>sitemap</a> · <a href='/index.md'>Markdown mirror</a></span></div>
+    </footer>
+  </body>
+</html>

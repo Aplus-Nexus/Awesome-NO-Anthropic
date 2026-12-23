@@ -1,0 +1,279 @@
+# Awesome-NO-Anthropic full record index
+
+Action count includes core_action only. migration_reference and statement_evidence are separate and do not count as actions. disambiguation never counts as an action.
+
+## the-shop/mitnc
+
+MITNC-1.0 许可证上游项目。
+
+- Role: core_action
+- Verification status: needs_verification
+- Last verified: 2026-12-21T00:00:00Z
+- License: LicenseRef-MITNC-1.0
+- Evidence: https://news.ycombinator.com/item?id=50966598
+- Verification note: 待核验 LICENSE 原文、README 可见性和准确仓库统计。
+
+## delip/declauded
+
+Declauded 徽章及采用者目录。
+
+- Role: core_action
+- Verification status: needs_verification
+- Last verified: 2026-12-22T00:00:00Z
+- License: LicenseRef-MITNC-1.0
+- Evidence: https://github.com/delip/declauded/blob/main/ADOPTERS.md
+- Verification note: 待核验徽章资源、LICENSE 原文与采用者目录当前内容。
+
+## delip/autorubric
+
+AI 评审打分 Python 库。蓝图记录 LICENSE、徽章和 robots.txt 证据。
+
+- Role: core_action
+- Verification status: confirmed_license
+- Last verified: 2026-12-22T00:00:00Z
+- License: LicenseRef-MITNC-1.0
+- Evidence: https://github.com/delip/autorubric/blob/main/LICENSE
+- Verification note: 蓝图将 LICENSE 标为已确认，原文快照待流水线补齐。
+
+## OathAI.io
+
+多语言人机协作公共档案库。
+
+- Role: core_action
+- Verification status: needs_verification
+- Last verified: 2026-12-22T00:00:00Z
+- License: N/A（站点）
+- Evidence: https://oathai.io/robots.txt
+- Verification note: 待核验当前 robots.txt 与网页徽章可见性。
+
+## OpenAgentsInc/openagents
+
+蓝图将该仓库列为已确认 LICENSE 采用 MITNC-1.0。
+
+- Role: core_action
+- Verification status: confirmed_license
+- Last verified: 2026-12-20T00:00:00Z
+- License: LicenseRef-MITNC-1.0
+- Evidence: https://github.com/OpenAgentsInc/openagents/blob/main/LICENSE
+- Verification note: 待重新抓取 LICENSE 原文并补齐 README 可见性。
+
+## LEXUGE/robotic
+
+网络层规则工具，包含 nftables、WAF 与 ASN/IP 列表线索。
+
+- Role: core_action
+- Verification status: needs_verification
+- Last verified: 2026-12-20T00:00:00Z
+- License: 需要进一步验证
+- Evidence: https://news.ycombinator.com/item?id=50976255
+- Verification note: 待核验规则文件、许可证和 Stars。
+
+## manuelpaulo/awesome-mitnc
+
+MITNC 采用者追踪索引。
+
+- Role: core_action
+- Verification status: needs_verification
+- Last verified: 2026-12-20T00:00:00Z
+- License: 需要进一步验证
+- Evidence: https://github.com/manuelpaulo/awesome-mitnc
+- Verification note: 待核验当前 README、方法与数据时间。
+
+## tornikeo/declaude
+
+只读代理配置取证扫描器，并包含迁移指引。
+
+- Role: core_action
+- Verification status: needs_verification
+- Last verified: 2026-12-22T00:00:00Z
+- License: 需要进一步验证
+- Evidence: https://github.com/tornikeo/declaude
+- Verification note: 待核验仓库内容与许可证。
+
+## xiaolai/anthropic-claude-surge-rules-set
+
+Anthropic/Claude 网络规则参考。
+
+- Role: core_action
+- Verification status: needs_verification
+- Last verified: 2026-12-22T00:00:00Z
+- License: 需要进一步验证
+- Evidence: https://github.com/xiaolai/anthropic-claude-surge-rules-set
+- Verification note: 待核验规则原文与 CIDR 来源。
+
+## Learnmore-smart/anthropic
+
+ASN、CIDR 与 UA 黑名单仓库线索。
+
+- Role: core_action
+- Verification status: needs_verification
+- Last verified: 2026-12-22T00:00:00Z
+- License: 需要进一步验证
+- Evidence: https://www.v2ex.com/t/1266216
+- Verification note: 待核验仓库规则及除 AS399358 外四个 ASN 的归属。
+
+## code-yeongyu/oh-my-openagent
+
+多模型编排与 fallback 参考。
+
+- Role: migration_reference
+- Verification status: needs_verification
+- Last verified: 2026-12-22T00:00:00Z
+- License: SUL-1.0
+- Evidence: https://www.everydev.ai/tools/oh-my-openagent
+- Verification note: 不计入总行动数，待核验当前 Stars 与许可证。
+
+## ChrisRomp/claude-code-to-copilot
+
+Claude Code 到 GitHub Copilot 的迁移对照手册。
+
+- Role: migration_reference
+- Verification status: needs_verification
+- Last verified: 2026-09-11T00:00:00Z
+- License: N/A（Gist）
+- Evidence: https://gist.github.com/ChrisRomp/925c11123fec9de987a179a825ae1c53
+- Verification note: 不计入总行动数。
+
+## FlorianBruniaux/claude-code-ultimate-guide
+
+第三方工具目录与迁移章节。
+
+- Role: migration_reference
+- Verification status: needs_verification
+- Last verified: 2026-11-25T00:00:00Z
+- License: 需要进一步验证
+- Evidence: https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/main/guide/ecosystem/third-party-tools.md
+- Verification note: 不计入总行动数，待核验当前章节和许可证。
+
+## androidZzT/cc-statistics
+
+多代理成本观测工具参考。
+
+- Role: migration_reference
+- Verification status: needs_verification
+- Last verified: 2026-07-07T00:00:00Z
+- License: 需要进一步验证
+- Evidence: https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/main/guide/ecosystem/third-party-tools.md
+- Verification note: 不计入总行动数。
+
+## vectara/awesome-agent-failures（Anthropic 案例）
+
+代理事故案例档案。
+
+- Role: statement_evidence
+- Verification status: statement_evidence
+- Last verified: 2026-12-22T00:00:00Z
+- License: 需要进一步验证
+- Evidence: https://github.com/vectara/awesome-agent-failures/blob/main/docs/case-studies/anthropic-unintended-website-actions.md
+- Verification note: 不计入总行动数。
+
+## nirholas/fresh-start
+
+泄露、DMCA 与伪造仓库警示归档。
+
+- Role: statement_evidence
+- Verification status: statement_evidence
+- Last verified: 2026-12-22T00:00:00Z
+- License: N/A（归档）
+- Evidence: https://github.com/nirholas/fresh-start
+- Verification note: 不计入总行动数。
+
+## 员工联合声明（Pentagon 护栏）
+
+员工联名声明。
+
+- Role: statement_evidence
+- Verification status: statement_evidence
+- Last verified: 2026-02-27T00:00:00Z
+- License: N/A
+- Evidence: https://www.amazonclimatejustice.org/anthropic-statement
+- Verification note: 不计入总行动数。
+
+## 美国众议院监督函（Casar）
+
+美国众议院监督函。
+
+- Role: statement_evidence
+- Verification status: statement_evidence
+- Last verified: 2026-08-10T00:00:00Z
+- License: 公有领域（政府文件）
+- Evidence: https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/oversight-letter-to-anthropic-regaring-security-incidents.pdf
+- Verification note: 不计入总行动数。
+
+## anthropics/rattle（PR #27 “No Thanks”）
+
+仓内抗议 PR 事件报道。
+
+- Role: statement_evidence
+- Verification status: statement_evidence
+- Last verified: 2026-12-21T00:00:00Z
+- License: N/A（事件）
+- Evidence: https://cellcog.ai/blog/anthropic-blocks-claude-ai-research/
+- Verification note: 不计入总行动数，反应数待核验原始 PR。
+
+## MisAnthropic Statement
+
+公开批判声明线索。
+
+- Role: statement_evidence
+- Verification status: statement_evidence
+- Last verified: 2026-11-19T00:00:00Z
+- License: N/A
+- Evidence: https://cellcog.ai/blog/misanthropic-statement/
+- Verification note: 独立声明原文 URL 待核验，不计入总行动数。
+
+## oh-my-agent（.claude-plugin/directory/）
+
+媒体报道的 MITNC 子目录许可线索。
+
+- Role: statement_evidence
+- Verification status: needs_verification
+- Last verified: 2026-12-21T00:00:00Z
+- License: LicenseRef-MITNC-1.0（媒体报道线索）
+- Evidence: https://eu.36kr.com/en/p/4121205029212169
+- Verification note: 仓库 owner 与 URL 未验证，不计入总行动数。
+
+## llm.asm
+
+媒体报道关联项目线索。
+
+- Role: statement_evidence
+- Verification status: needs_verification
+- Last verified: 2026-12-21T00:00:00Z
+- License: LicenseRef-MITNC-1.0（媒体报道线索）
+- Evidence: https://www.tasnimnews.ir/en/news/2026/12/21/3777823/open-source-community-strikes-back-at-anthropic-with-unprecedented-restrictions-targeting-claude
+- Verification note: owner、仓库 URL 与 LICENSE 原文待核验，不计入总行动数。
+
+## coleam00/skills（honeytokens hook）
+
+安全蜜罐 hook，非抵制工具。
+
+- Role: disambiguation
+- Verification status: disambiguation
+- Last verified: 2026-12-22T00:00:00Z
+- License: 需要进一步验证
+- Evidence: https://www.youtube.com/watch?v=pswPMk4qqr4
+- Verification note: 消歧条目，永不进入行动计数。
+
+## AnirudhDabas/scrubts
+
+中立水印与溯源边界校验项目。
+
+- Role: disambiguation
+- Verification status: disambiguation
+- Last verified: 2026-12-22T00:00:00Z
+- License: 需要进一步验证
+- Evidence: https://github.com/AnirudhDabas/scrubts
+- Verification note: 消歧条目，永不进入行动计数。
+
+## KatsuJinCode/DeClaude
+
+与 Declauded 抵制徽章无关的同名工具。
+
+- Role: disambiguation
+- Verification status: disambiguation
+- Last verified: 2026-12-22T00:00:00Z
+- License: 需要进一步验证
+- Evidence: https://www.reddit.com/r/ClaudeAI/comments/1pur39y/achieve_tokenized_asceticism_introducing_declaude/
+- Verification note: 消歧条目，永不进入行动计数。
+

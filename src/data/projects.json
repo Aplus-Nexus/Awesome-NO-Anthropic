@@ -1,0 +1,506 @@
+[
+  {
+    "slug": "the-shop-mitnc",
+    "name": "the-shop/mitnc",
+    "repo_url": "https://github.com/the-shop/mitnc",
+    "action_type": [
+      "license"
+    ],
+    "role": "core_action",
+    "license": "LicenseRef-MITNC-1.0",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-21T00:00:00Z",
+    "evidence_url": "https://news.ycombinator.com/item?id=50966598",
+    "r2_snapshot_key": null,
+    "star_approx": "~14,000–15,000+（2026-12-21 报道口径）",
+    "summary": "MITNC-1.0 许可证上游项目。",
+    "verification_note": "待核验 LICENSE 原文、README 可见性和准确仓库统计。"
+  },
+  {
+    "slug": "delip-declauded",
+    "name": "delip/declauded",
+    "repo_url": "https://github.com/delip/declauded",
+    "action_type": [
+      "badge"
+    ],
+    "role": "core_action",
+    "license": "LicenseRef-MITNC-1.0",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-22T00:00:00Z",
+    "evidence_url": "https://github.com/delip/declauded/blob/main/ADOPTERS.md",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "Declauded 徽章及采用者目录。",
+    "verification_note": "待核验徽章资源、LICENSE 原文与采用者目录当前内容。"
+  },
+  {
+    "slug": "delip-autorubric",
+    "name": "delip/autorubric",
+    "repo_url": "https://github.com/delip/autorubric",
+    "action_type": [
+      "license",
+      "badge",
+      "network"
+    ],
+    "role": "core_action",
+    "license": "LicenseRef-MITNC-1.0",
+    "verification_status": "confirmed_license",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-22T00:00:00Z",
+    "evidence_url": "https://github.com/delip/autorubric/blob/main/LICENSE",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "AI 评审打分 Python 库。蓝图记录 LICENSE、徽章和 robots.txt 证据。",
+    "verification_note": "蓝图将 LICENSE 标为已确认，原文快照待流水线补齐。"
+  },
+  {
+    "slug": "oathai",
+    "name": "OathAI.io",
+    "repo_url": "https://oathai.io/",
+    "action_type": [
+      "badge",
+      "network"
+    ],
+    "role": "core_action",
+    "license": "N/A（站点）",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-22T00:00:00Z",
+    "evidence_url": "https://oathai.io/robots.txt",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "多语言人机协作公共档案库。",
+    "verification_note": "待核验当前 robots.txt 与网页徽章可见性。"
+  },
+  {
+    "slug": "openagentsinc-openagents",
+    "name": "OpenAgentsInc/openagents",
+    "repo_url": "https://github.com/OpenAgentsInc/openagents",
+    "action_type": [
+      "license"
+    ],
+    "role": "core_action",
+    "license": "LicenseRef-MITNC-1.0",
+    "verification_status": "confirmed_license",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-20T00:00:00Z",
+    "evidence_url": "https://github.com/OpenAgentsInc/openagents/blob/main/LICENSE",
+    "r2_snapshot_key": null,
+    "star_approx": 492,
+    "summary": "蓝图将该仓库列为已确认 LICENSE 采用 MITNC-1.0。",
+    "verification_note": "待重新抓取 LICENSE 原文并补齐 README 可见性。"
+  },
+  {
+    "slug": "lexuge-robotic",
+    "name": "LEXUGE/robotic",
+    "repo_url": "https://github.com/LEXUGE/robotic",
+    "action_type": [
+      "network"
+    ],
+    "role": "core_action",
+    "license": "需要进一步验证",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-20T00:00:00Z",
+    "evidence_url": "https://news.ycombinator.com/item?id=50976255",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "网络层规则工具，包含 nftables、WAF 与 ASN/IP 列表线索。",
+    "verification_note": "待核验规则文件、许可证和 Stars。"
+  },
+  {
+    "slug": "manuelpaulo-awesome-mitnc",
+    "name": "manuelpaulo/awesome-mitnc",
+    "repo_url": "https://github.com/manuelpaulo/awesome-mitnc",
+    "action_type": [
+      "license"
+    ],
+    "role": "core_action",
+    "license": "需要进一步验证",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-20T00:00:00Z",
+    "evidence_url": "https://github.com/manuelpaulo/awesome-mitnc",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "MITNC 采用者追踪索引。",
+    "verification_note": "待核验当前 README、方法与数据时间。"
+  },
+  {
+    "slug": "tornikeo-declaude",
+    "name": "tornikeo/declaude",
+    "repo_url": "https://github.com/tornikeo/declaude",
+    "action_type": [
+      "forensic",
+      "off-ramp"
+    ],
+    "role": "core_action",
+    "license": "需要进一步验证",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-22T00:00:00Z",
+    "evidence_url": "https://github.com/tornikeo/declaude",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "只读代理配置取证扫描器，并包含迁移指引。",
+    "verification_note": "待核验仓库内容与许可证。"
+  },
+  {
+    "slug": "xiaolai-anthropic-claude-surge-rules-set",
+    "name": "xiaolai/anthropic-claude-surge-rules-set",
+    "repo_url": "https://github.com/xiaolai/anthropic-claude-surge-rules-set",
+    "action_type": [
+      "network"
+    ],
+    "role": "core_action",
+    "license": "需要进一步验证",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-22T00:00:00Z",
+    "evidence_url": "https://github.com/xiaolai/anthropic-claude-surge-rules-set",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "Anthropic/Claude 网络规则参考。",
+    "verification_note": "待核验规则原文与 CIDR 来源。"
+  },
+  {
+    "slug": "learnmore-smart-anthropic",
+    "name": "Learnmore-smart/anthropic",
+    "repo_url": "https://github.com/Learnmore-smart/anthropic",
+    "action_type": [
+      "network"
+    ],
+    "role": "core_action",
+    "license": "需要进一步验证",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-22T00:00:00Z",
+    "evidence_url": "https://www.v2ex.com/t/1266216",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "ASN、CIDR 与 UA 黑名单仓库线索。",
+    "verification_note": "待核验仓库规则及除 AS399358 外四个 ASN 的归属。"
+  },
+  {
+    "slug": "code-yeongyu-oh-my-openagent",
+    "name": "code-yeongyu/oh-my-openagent",
+    "repo_url": "https://github.com/code-yeongyu/oh-my-openagent",
+    "action_type": [
+      "off-ramp"
+    ],
+    "role": "migration_reference",
+    "license": "SUL-1.0",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-22T00:00:00Z",
+    "evidence_url": "https://www.everydev.ai/tools/oh-my-openagent",
+    "r2_snapshot_key": null,
+    "star_approx": "~71,600（蓝图引用快照）",
+    "summary": "多模型编排与 fallback 参考。",
+    "verification_note": "不计入总行动数，待核验当前 Stars 与许可证。"
+  },
+  {
+    "slug": "chrisromp-claude-code-to-copilot",
+    "name": "ChrisRomp/claude-code-to-copilot",
+    "repo_url": "https://gist.github.com/ChrisRomp/925c11123fec9de987a179a825ae1c53",
+    "action_type": [
+      "off-ramp"
+    ],
+    "role": "migration_reference",
+    "license": "N/A（Gist）",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-09-11T00:00:00Z",
+    "evidence_url": "https://gist.github.com/ChrisRomp/925c11123fec9de987a179a825ae1c53",
+    "r2_snapshot_key": null,
+    "star_approx": 0,
+    "summary": "Claude Code 到 GitHub Copilot 的迁移对照手册。",
+    "verification_note": "不计入总行动数。"
+  },
+  {
+    "slug": "florianbruniaux-claude-code-ultimate-guide",
+    "name": "FlorianBruniaux/claude-code-ultimate-guide",
+    "repo_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide",
+    "action_type": [
+      "off-ramp"
+    ],
+    "role": "migration_reference",
+    "license": "需要进一步验证",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-11-25T00:00:00Z",
+    "evidence_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/main/guide/ecosystem/third-party-tools.md",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "第三方工具目录与迁移章节。",
+    "verification_note": "不计入总行动数，待核验当前章节和许可证。"
+  },
+  {
+    "slug": "androidzzt-cc-statistics",
+    "name": "androidZzT/cc-statistics",
+    "repo_url": "https://github.com/androidZzT/cc-statistics",
+    "action_type": [
+      "off-ramp"
+    ],
+    "role": "migration_reference",
+    "license": "需要进一步验证",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-07-07T00:00:00Z",
+    "evidence_url": "https://github.com/FlorianBruniaux/claude-code-ultimate-guide/blob/main/guide/ecosystem/third-party-tools.md",
+    "r2_snapshot_key": null,
+    "star_approx": 109,
+    "summary": "多代理成本观测工具参考。",
+    "verification_note": "不计入总行动数。"
+  },
+  {
+    "slug": "vectara-awesome-agent-failures-anthropic-case",
+    "name": "vectara/awesome-agent-failures（Anthropic 案例）",
+    "repo_url": "https://github.com/vectara/awesome-agent-failures",
+    "action_type": [
+      "statements"
+    ],
+    "role": "statement_evidence",
+    "license": "需要进一步验证",
+    "verification_status": "statement_evidence",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-22T00:00:00Z",
+    "evidence_url": "https://github.com/vectara/awesome-agent-failures/blob/main/docs/case-studies/anthropic-unintended-website-actions.md",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "代理事故案例档案。",
+    "verification_note": "不计入总行动数。"
+  },
+  {
+    "slug": "nirholas-fresh-start",
+    "name": "nirholas/fresh-start",
+    "repo_url": "https://github.com/nirholas/fresh-start",
+    "action_type": [
+      "statements"
+    ],
+    "role": "statement_evidence",
+    "license": "N/A（归档）",
+    "verification_status": "statement_evidence",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-22T00:00:00Z",
+    "evidence_url": "https://github.com/nirholas/fresh-start",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "泄露、DMCA 与伪造仓库警示归档。",
+    "verification_note": "不计入总行动数。"
+  },
+  {
+    "slug": "employee-joint-statement-pentagon-safeguards",
+    "name": "员工联合声明（Pentagon 护栏）",
+    "repo_url": "https://www.amazonclimatejustice.org/anthropic-statement",
+    "action_type": [
+      "statements"
+    ],
+    "role": "statement_evidence",
+    "license": "N/A",
+    "verification_status": "statement_evidence",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-02-27T00:00:00Z",
+    "evidence_url": "https://www.amazonclimatejustice.org/anthropic-statement",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "员工联名声明。",
+    "verification_note": "不计入总行动数。"
+  },
+  {
+    "slug": "casar-house-oversight-letter",
+    "name": "美国众议院监督函（Casar）",
+    "repo_url": "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/oversight-letter-to-anthropic-regaring-security-incidents.pdf",
+    "action_type": [
+      "statements"
+    ],
+    "role": "statement_evidence",
+    "license": "公有领域（政府文件）",
+    "verification_status": "statement_evidence",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-08-10T00:00:00Z",
+    "evidence_url": "https://casar.house.gov/sites/evo-subsites/casar.house.gov/files/evo-media-document/oversight-letter-to-anthropic-regaring-security-incidents.pdf",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "美国众议院监督函。",
+    "verification_note": "不计入总行动数。"
+  },
+  {
+    "slug": "anthropics-rattle-pr-27-no-thanks",
+    "name": "anthropics/rattle（PR #27 “No Thanks”）",
+    "repo_url": "https://github.com/anthropics/rattle",
+    "action_type": [
+      "statements"
+    ],
+    "role": "statement_evidence",
+    "license": "N/A（事件）",
+    "verification_status": "statement_evidence",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-21T00:00:00Z",
+    "evidence_url": "https://cellcog.ai/blog/anthropic-blocks-claude-ai-research/",
+    "r2_snapshot_key": null,
+    "star_approx": "12,113 reactions（蓝图二手报道值）",
+    "summary": "仓内抗议 PR 事件报道。",
+    "verification_note": "不计入总行动数，反应数待核验原始 PR。"
+  },
+  {
+    "slug": "misanthropic-statement",
+    "name": "MisAnthropic Statement",
+    "repo_url": "需要进一步验证",
+    "action_type": [
+      "statements"
+    ],
+    "role": "statement_evidence",
+    "license": "N/A",
+    "verification_status": "statement_evidence",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-11-19T00:00:00Z",
+    "evidence_url": "https://cellcog.ai/blog/misanthropic-statement/",
+    "r2_snapshot_key": null,
+    "star_approx": "N/A（蓝图报道 92 名签署者）",
+    "summary": "公开批判声明线索。",
+    "verification_note": "独立声明原文 URL 待核验，不计入总行动数。"
+  },
+  {
+    "slug": "oh-my-agent-unverified-repo",
+    "name": "oh-my-agent（.claude-plugin/directory/）",
+    "repo_url": "需要进一步验证",
+    "action_type": [
+      "license"
+    ],
+    "role": "statement_evidence",
+    "license": "LicenseRef-MITNC-1.0（媒体报道线索）",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-21T00:00:00Z",
+    "evidence_url": "https://eu.36kr.com/en/p/4121205029212169",
+    "r2_snapshot_key": null,
+    "star_approx": "1,526（36Kr 报道值）",
+    "summary": "媒体报道的 MITNC 子目录许可线索。",
+    "verification_note": "仓库 owner 与 URL 未验证，不计入总行动数。"
+  },
+  {
+    "slug": "llm-asm-unverified-repo",
+    "name": "llm.asm",
+    "repo_url": "需要进一步验证",
+    "action_type": [
+      "license"
+    ],
+    "role": "statement_evidence",
+    "license": "LicenseRef-MITNC-1.0（媒体报道线索）",
+    "verification_status": "needs_verification",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-21T00:00:00Z",
+    "evidence_url": "https://www.tasnimnews.ir/en/news/2026/12/21/3777823/open-source-community-strikes-back-at-anthropic-with-unprecedented-restrictions-targeting-claude",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "媒体报道关联项目线索。",
+    "verification_note": "owner、仓库 URL 与 LICENSE 原文待核验，不计入总行动数。"
+  },
+  {
+    "slug": "coleam00-skills-honeytokens",
+    "name": "coleam00/skills（honeytokens hook）",
+    "repo_url": "https://github.com/coleam00/skills/tree/main/hooks/honeytokens",
+    "action_type": [
+      "forensic"
+    ],
+    "role": "disambiguation",
+    "license": "需要进一步验证",
+    "verification_status": "disambiguation",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-22T00:00:00Z",
+    "evidence_url": "https://www.youtube.com/watch?v=pswPMk4qqr4",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "安全蜜罐 hook，非抵制工具。",
+    "verification_note": "消歧条目，永不进入行动计数。"
+  },
+  {
+    "slug": "anirudhdabas-scrubts",
+    "name": "AnirudhDabas/scrubts",
+    "repo_url": "https://github.com/AnirudhDabas/scrubts",
+    "action_type": [
+      "forensic"
+    ],
+    "role": "disambiguation",
+    "license": "需要进一步验证",
+    "verification_status": "disambiguation",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-22T00:00:00Z",
+    "evidence_url": "https://github.com/AnirudhDabas/scrubts",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "中立水印与溯源边界校验项目。",
+    "verification_note": "消歧条目，永不进入行动计数。"
+  },
+  {
+    "slug": "katsujincode-declaude",
+    "name": "KatsuJinCode/DeClaude",
+    "repo_url": "https://github.com/KatsuJinCode/DeClaude",
+    "action_type": [
+      "forensic"
+    ],
+    "role": "disambiguation",
+    "license": "需要进一步验证",
+    "verification_status": "disambiguation",
+    "readme_notice_visible": null,
+    "declauded_badge_visible": null,
+    "owner_bulk_relicense_count": null,
+    "last_verified": "2026-12-22T00:00:00Z",
+    "evidence_url": "https://www.reddit.com/r/ClaudeAI/comments/1pur39y/achieve_tokenized_asceticism_introducing_declaude/",
+    "r2_snapshot_key": null,
+    "star_approx": null,
+    "summary": "与 Declauded 抵制徽章无关的同名工具。",
+    "verification_note": "消歧条目，永不进入行动计数。"
+  }
+]

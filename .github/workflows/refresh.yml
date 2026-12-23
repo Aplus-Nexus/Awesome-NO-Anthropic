@@ -1,0 +1,39 @@
+name: Refresh source metadata
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Refresh source evidence
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/refresh.mjs
+      - name: Publish refresh summary
+        run: |
+          if [ -f data/refresh-summary.json ]; then
+            {
+              echo '## Refresh summary'
+              echo
+              echo '```json'
+              cat data/refresh-summary.json
+              echo '```'
+            } >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Commit data changes
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/
+          git diff --cached --quiet || git commit -m 'chore: refresh source evidence'
+          git push

@@ -1,0 +1,49 @@
+# Awesome-NO-Anthropic
+
+> Evidence-first cross-layer index of open-source actions, migration references, statements and disambiguation records.
+
+## Navigation
+
+- /
+- /layers/license
+- /layers/badge
+- /layers/network
+- /layers/off-ramp
+- /layers/statements
+- /layers/forensic
+- /faq
+
+## Counting
+
+- Total action count includes role=core_action only.
+- migration_reference and statement_evidence are separate counters and do not count as actions.
+- disambiguation never enters action counts.
+- Unknown values remain pending verification.
+
+## Records
+
+- [the-shop/mitnc](/projects/the-shop-mitnc.md) · core_action · needs_verification · 2026-12-21
+- [delip/declauded](/projects/delip-declauded.md) · core_action · needs_verification · 2026-12-22
+- [delip/autorubric](/projects/delip-autorubric.md) · core_action · confirmed_license · 2026-12-22
+- [OathAI.io](/projects/oathai.md) · core_action · needs_verification · 2026-12-22
+- [OpenAgentsInc/openagents](/projects/openagentsinc-openagents.md) · core_action · confirmed_license · 2026-12-20
+- [LEXUGE/robotic](/projects/lexuge-robotic.md) · core_action · needs_verification · 2026-12-20
+- [manuelpaulo/awesome-mitnc](/projects/manuelpaulo-awesome-mitnc.md) · core_action · needs_verification · 2026-12-20
+- [tornikeo/declaude](/projects/tornikeo-declaude.md) · core_action · needs_verification · 2026-12-22
+- [xiaolai/anthropic-claude-surge-rules-set](/projects/xiaolai-anthropic-claude-surge-rules-set.md) · core_action · needs_verification · 2026-12-22
+- [Learnmore-smart/anthropic](/projects/learnmore-smart-anthropic.md) · core_action · needs_verification · 2026-12-22
+- [code-yeongyu/oh-my-openagent](/projects/code-yeongyu-oh-my-openagent.md) · migration_reference · needs_verification · 2026-12-22
+- [ChrisRomp/claude-code-to-copilot](/projects/chrisromp-claude-code-to-copilot.md) · migration_reference · needs_verification · 2026-09-11
+- [FlorianBruniaux/claude-code-ultimate-guide](/projects/florianbruniaux-claude-code-ultimate-guide.md) · migration_reference · needs_verification · 2026-11-25
+- [androidZzT/cc-statistics](/projects/androidzzt-cc-statistics.md) · migration_reference · needs_verification · 2026-07-07
+- [vectara/awesome-agent-failures（Anthropic 案例）](/projects/vectara-awesome-agent-failures-anthropic-case.md) · statement_evidence · statement_evidence · 2026-12-22
+- [nirholas/fresh-start](/projects/nirholas-fresh-start.md) · statement_evidence · statement_evidence · 2026-12-22
+- [员工联合声明（Pentagon 护栏）](/projects/employee-joint-statement-pentagon-safeguards.md) · statement_evidence · statement_evidence · 2026-02-27
+- [美国众议院监督函（Casar）](/projects/casar-house-oversight-letter.md) · statement_evidence · statement_evidence · 2026-08-10
+- [anthropics/rattle（PR #27 “No Thanks”）](/projects/anthropics-rattle-pr-27-no-thanks.md) · statement_evidence · statement_evidence · 2026-12-21
+- [MisAnthropic Statement](/projects/misanthropic-statement.md) · statement_evidence · statement_evidence · 2026-11-19
+- [oh-my-agent（.claude-plugin/directory/）](/projects/oh-my-agent-unverified-repo.md) · statement_evidence · needs_verification · 2026-12-21
+- [llm.asm](/projects/llm-asm-unverified-repo.md) · statement_evidence · needs_verification · 2026-12-21
+- [coleam00/skills（honeytokens hook）](/projects/coleam00-skills-honeytokens.md) · disambiguation · disambiguation · 2026-12-22
+- [AnirudhDabas/scrubts](/projects/anirudhdabas-scrubts.md) · disambiguation · disambiguation · 2026-12-22
+- [KatsuJinCode/DeClaude](/projects/katsujincode-declaude.md) · disambiguation · disambiguation · 2026-12-22

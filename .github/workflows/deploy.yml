@@ -1,0 +1,61 @@
+name: Deploy static site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run stats
+      - run: npm run check
+      - name: Build initial static assets
+        run: npm run build
+      - name: First deploy and resolve public URL
+        id: resolve-url
+        run: |
+          set -o pipefail
+          npx wrangler deploy 2>&1 | tee /tmp/wrangler-first-deploy.log
+          if [ -n "$KNOWN_PRODUCTION_URL" ]; then
+            site_url="$KNOWN_PRODUCTION_URL"
+          else
+            site_url=$(grep -Eo 'https://[A-Za-z0-9.-]+\.workers\.dev' /tmp/wrangler-first-deploy.log | tail -n 1 || true)
+          fi
+          if [ -z "$site_url" ]; then
+            echo 'Cloudflare did not report a workers.dev URL. Set the repository variable PRODUCTION_URL and rerun.' >&2
+            exit 1
+          fi
+          echo "SITE_URL=$site_url" >> "$GITHUB_ENV"
+          echo "site_url=$site_url" >> "$GITHUB_OUTPUT"
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          KNOWN_PRODUCTION_URL: ${{ vars.PRODUCTION_URL }}
+      - name: Build with resolved public URL
+        run: npm run build
+      - name: Deploy final static assets
+        run: |
+          set -o pipefail
+          npx wrangler deploy 2>&1 | tee /tmp/wrangler-final-deploy.log
+          {
+            echo '## Cloudflare deployment'
+            echo
+            echo "- URL: $SITE_URL"
+            echo '- Final deployment log:'
+            echo '```text'
+            cat /tmp/wrangler-final-deploy.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - name: Smoke-test deployment
+        run: node scripts/smoke-test.mjs "${{ steps.resolve-url.outputs.site_url }}"

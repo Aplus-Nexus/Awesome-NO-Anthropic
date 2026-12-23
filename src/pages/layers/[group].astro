@@ -1,0 +1,52 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectRow from '../../components/ProjectRow.astro';
+import projects from '../../data/projects.json';
+import groups from '../../../data/groups.json';
+export function getStaticPaths() { return groups.map((group) => ({ params: { group: group.id }, props: { group } })); }
+const { group } = Astro.props;
+const items = projects.filter((project) => project.action_type.includes(group.id));
+const coreCount = items.filter((project) => project.role === 'core_action').length;
+const migrationCount = items.filter((project) => project.role === 'migration_reference').length;
+const statementCount = items.filter((project) => project.role === 'statement_evidence').length;
+const disambiguationCount = items.filter((project) => project.role === 'disambiguation').length;
+---
+<BaseLayout title={group.label} canonical={'/layers/' + group.id} markdown={'/layers/' + group.id + '.md'} description={group.description}>
+  <section class='shell layer-intro'>
+    <div><div class='eyebrow'>Evidence layer · {items.length} records</div><h1>{group.label}</h1></div>
+    <div><p>{group.description}</p><p>{group.scope}</p><p><strong>{coreCount}</strong> core actions · <strong>{migrationCount}</strong> migration references · <strong>{statementCount}</strong> statement evidence · <strong>{disambiguationCount}</strong> disambiguation entries. Migration references and statement evidence do not count as total actions. Disambiguation never counts as an action.</p></div>
+  </section>
+  <section class='shell section' style='padding-top:10px'>
+    <div class='filter-bar' data-project-filters>
+      <label>Verification status<select data-filter='status'><option value='all'>All statuses</option><option value='confirmed_license'>LICENSE confirmed</option><option value='readme_only'>README only</option><option value='needs_verification'>Pending verification</option><option value='statement_evidence'>Statement evidence</option><option value='disambiguation'>Disambiguation</option></select></label>
+      <label>README visibility<select data-filter='readme'><option value='all'>All states</option><option value='visible'>Visible</option><option value='hidden'>Not visible</option><option value='unknown'>Pending verification</option></select></label>
+      <label class='check-label'><input type='checkbox' data-filter='collapse-bulk' /> Fold confirmed bulk re-sign owners</label>
+    </div>
+    <p class='result-count' data-result-count aria-live='polite'>Showing {items.length} of {items.length} records</p>
+    <div class='cards-list'>
+      {items.map((project) => <ProjectRow project={project} />)}
+    </div>
+    <noscript><p class='note'>All records are visible. Filters require JavaScript.</p></noscript>
+  </section>
+  <script>
+    const filterBar = document.querySelector<HTMLElement>('[data-project-filters]');
+    const rows = [...document.querySelectorAll<HTMLElement>('.project-row')];
+    const countNode = document.querySelector<HTMLElement>('[data-result-count]');
+    if (!filterBar || !countNode) throw new Error('Filter controls are missing from the layer page.');
+    const updateRows = () => {
+      const status = filterBar.querySelector<HTMLSelectElement>('[data-filter="status"]')?.value ?? 'all';
+      const readme = filterBar.querySelector<HTMLSelectElement>('[data-filter="readme"]')?.value ?? 'all';
+      const collapseBulk = filterBar.querySelector<HTMLInputElement>('[data-filter="collapse-bulk"]')?.checked ?? false;
+      let visible = 0;
+      for (const row of rows) {
+        const matches = (status === 'all' || row.dataset.status === status) &&
+          (readme === 'all' || row.dataset.readme === readme) &&
+          (!collapseBulk || row.dataset.bulk !== 'yes');
+        row.classList.toggle('is-hidden', !matches);
+        visible += Number(matches);
+      }
+      countNode.textContent = 'Showing ' + visible + ' of ' + rows.length + ' records';
+    };
+    filterBar.addEventListener('change', updateRows);
+  </script>
+</BaseLayout>

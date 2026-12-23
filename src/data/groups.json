@@ -1,0 +1,44 @@
+[
+  {
+    "id": "license",
+    "label": "License",
+    "short_label": "LICENSE",
+    "description": "许可证文本与仓库采用记录。LICENSE 原文确认与 README、manifest 或 description 声明分开显示。",
+    "scope": "MITNC-1.0 及相关许可采用线索、许可索引与协议移植记录。"
+  },
+  {
+    "id": "badge",
+    "label": "Badge",
+    "short_label": "BADGE",
+    "description": "首屏徽章与可见立场声明。徽章可见性与许可证文本核验分别记录。",
+    "scope": "declauded 徽章、采用者目录与仓库可见性。"
+  },
+  {
+    "id": "network",
+    "label": "Network",
+    "short_label": "NETWORK",
+    "description": "网络层爬虫策略、IP/ASN 规则和 robots.txt 证据。",
+    "scope": "网络规则仓库、站点 robots.txt 与相关封锁配置。"
+  },
+  {
+    "id": "off-ramp",
+    "label": "Off-ramp",
+    "short_label": "OFF-RAMP",
+    "description": "帮助用户迁离单一供应商或转向多模型工作流的迁移资料。",
+    "scope": "迁移指南、模型编排器、多工具目录与观测工具。"
+  },
+  {
+    "id": "statements",
+    "label": "Statements & evidence",
+    "short_label": "STATEMENTS",
+    "description": "公开声明、官方问责材料、事故档案及新闻事件证据。",
+    "scope": "署名声明、政府文件、仓库事件与待核验报道线索。"
+  },
+  {
+    "id": "forensic",
+    "label": "Forensic & disambiguation",
+    "short_label": "FORENSIC",
+    "description": "代理残留审计与容易混淆的同名或中立项目。消歧条目会单独显示，永不计入行动数。",
+    "scope": "只读取证扫描、同名项目识别与边界说明。"
+  }
+]
