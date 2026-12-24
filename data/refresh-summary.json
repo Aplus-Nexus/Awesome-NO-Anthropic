@@ -1,0 +1,37 @@
+{
+  "run_at": "2026-12-24T10:42:26.108Z",
+  "repositories_attempted": 18,
+  "records_refreshed": 17,
+  "records_changed": 17,
+  "records_unchanged": 0,
+  "license_sources_fetched": 15,
+  "readme_sources_fetched": 17,
+  "not_modified_responses": 0,
+  "request_failures": 3,
+  "search_slices_attempted": 15,
+  "search_requests": 15,
+  "search_items_seen": 1,
+  "discovered_candidates": 1,
+  "discovered_new": 1,
+  "discovered_changed": 0,
+  "special_sources": {
+    "declauded_adopters": {
+      "status": "fetched",
+      "entries": 2,
+      "snapshot": "data/snapshots/delip-declauded/ADOPTERS.md"
+    },
+    "robotic_rules": {
+      "status": "fetched",
+      "files_selected": 0,
+      "files_available": 0,
+      "snapshot_dir": "data/snapshots/LEXUGE-robotic/rules/"
+    }
+  },
+  "quota_warning": true,
+  "rate_limit_remaining_minimum": 0,
+  "incomplete": [
+    "D1/R2 snapshots are not enabled in the MVP. Raw source files are kept under data/snapshots/.",
+    "New search candidates remain in data/discovered-repositories.json until manually classified.",
+    "Bulk-relicense owner totals remain pending until owner-level history data is supplied."
+  ]
+}
