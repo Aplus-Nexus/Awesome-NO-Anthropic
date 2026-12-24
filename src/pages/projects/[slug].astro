@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { pagePath } from '../../site-path';
 import projects from '../../data/projects.json';
 import groups from '../../../data/groups.json';
 export function getStaticPaths() { return projects.map((project) => ({ params: { slug: project.slug }, props: { project } })); }
@@ -29,7 +30,7 @@ const jsonLd = { '@context': 'https://schema.org', '@type': project.repo_url.sta
         </dl>
         <div class='evidence-list'><a class='evidence-link' href={project.repo_url} target='_blank' rel='noreferrer'>Primary project URL · {project.repo_url}</a><a class='evidence-link' href={project.evidence_url} target='_blank' rel='noreferrer'>Evidence URL · {project.evidence_url}</a></div>
       </div>
-      <aside class='side-card'><h2>Verification boundary</h2><p>Status follows the blueprint seed record. Source files have not all been fetched into timestamped snapshots yet. Null visibility and owner-count fields remain pending verification.</p><p><a href={'/layers/' + project.action_type[0]}>Open the {groupNames[0]} layer</a></p></aside>
+      <aside class='side-card'><h2>Verification boundary</h2><p>Status follows the blueprint seed record. Source files have not all been fetched into timestamped snapshots yet. Null visibility and owner-count fields remain pending verification.</p><p><a href={pagePath('/layers/' + project.action_type[0])}>Open the {groupNames[0]} layer</a></p></aside>
     </div>
   </section>
 </BaseLayout>

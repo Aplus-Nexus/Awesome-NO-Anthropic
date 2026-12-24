@@ -1,17 +1,18 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { pagePath } from '../site-path';
 import projects from '../data/projects.json';
 import groups from '../../data/groups.json';
 const core = projects.filter((project) => project.role === 'core_action');
 const migrations = projects.filter((project) => project.role === 'migration_reference');
 const statements = projects.filter((project) => project.role === 'statement_evidence');
-const siteUrl = (Astro.site?.toString() ?? 'https://awesome-no-anthropic.pages.dev').replace(/\/$/, '');
+const siteUrl = new URL(pagePath('/'), Astro.site).toString();
 const counts = new Map(groups.map((group) => [group.id, projects.filter((project) => project.action_type.includes(group.id)).length]));
 const layerActions = new Map(groups.map((group) => [group.id, projects.filter((project) => project.action_type.includes(group.id) && project.role === 'core_action').length]));
 const recent = [...projects].sort((a, b) => b.last_verified.localeCompare(a.last_verified)).slice(0, 8);
 const jsonLd = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'WebSite', name: 'Awesome-NO-Anthropic', url: siteUrl + '/' },
-  { '@type': 'Organization', name: 'Awesome-NO-Anthropic', url: siteUrl + '/' },
+  { '@type': 'WebSite', name: 'Awesome-NO-Anthropic', url: siteUrl },
+  { '@type': 'Organization', name: 'Awesome-NO-Anthropic', url: siteUrl },
   { '@type': 'Dataset', name: 'Awesome-NO-Anthropic seed index', description: 'Cross-layer evidence index with explicit verification status and role-isolated counts.', dateModified: recent[0]?.last_verified.slice(0, 10) ?? '2026-12-22', variableMeasured: ['core_action', 'migration_reference', 'statement_evidence', 'disambiguation'] }
 ] };
 ---
@@ -33,7 +34,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   <section class='section shell'>
     <div class='section-head'><h2>Six evidence layers</h2><p>Primary group is action_type. Cross-layer entries appear in each relevant layer and remain one action in the total.</p></div>
     <div class='layer-grid'>
-      {groups.map((group, index) => <a class='layer-card' href={'/layers/' + group.id}>
+      {groups.map((group, index) => <a class='layer-card' href={pagePath('/layers/' + group.id)}>
         <div><span class='layer-index'>LAYER / {String(index + 1).padStart(2, '0')}</span><h3>{group.label}</h3><p>{group.description}</p></div>
         <div class='layer-meta'><span>{counts.get(group.id)} seed entries</span><b>{layerActions.get(group.id)} actions</b></div>
       </a>)}
@@ -42,7 +43,7 @@ const jsonLd = { '@context': 'https://schema.org', '@graph': [
   <section class='directory'>
     <div class='shell'><div class='section-head'><h2>Recent verification records</h2><p>Dates come from each record’s last_verified field. Null evidence fields display as pending verification.</p></div>
       <div class='table-wrap'><table class='project-table'><thead><tr><th>Project</th><th>Role</th><th>Status</th><th>Last verified</th></tr></thead><tbody>
-        {recent.map((project) => <tr><td><a href={'/projects/' + project.slug}>{project.name}</a></td><td class='mono'>{project.role}</td><td>{project.verification_status}</td><td class='mono'>{project.last_verified.slice(0, 10)}</td></tr>)}
+        {recent.map((project) => <tr><td><a href={pagePath('/projects/' + project.slug)}>{project.name}</a></td><td class='mono'>{project.role}</td><td>{project.verification_status}</td><td class='mono'>{project.last_verified.slice(0, 10)}</td></tr>)}
       </tbody></table></div>
     </div>
   </section>

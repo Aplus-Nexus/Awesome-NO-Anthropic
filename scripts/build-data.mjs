@@ -1,8 +1,9 @@
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
+import { basePath, siteUrl } from '../site-config.mjs';
 
 const nl = String.fromCharCode(10);
-const siteUrl = (process.env.SITE_URL || 'https://awesome-no-anthropic.pages.dev').replace(/\/$/, '');
+const pageUrl = (path) => siteUrl + path + (basePath && path !== '/' ? '/' : '');
 const projects = JSON.parse(await readFile(new URL('../data/projects.json', import.meta.url), 'utf8'));
 const groups = JSON.parse(await readFile(new URL('../data/groups.json', import.meta.url), 'utf8'));
 const faqs = JSON.parse(await readFile(new URL('../data/faq.json', import.meta.url), 'utf8'));
@@ -49,7 +50,7 @@ for (const group of groups) {
       '  - https://github.com/the-shop/mitnc'
     ]), '', '# ' + group.label, '', group.description, '',
     'Seed entries: ' + items.length, '',
-    ...items.map((project) => '- [' + project.name + '](/projects/' + project.slug + ') · ' + project.verification_status + ' · ' + project.last_verified.slice(0, 10))
+    ...items.map((project) => '- [' + project.name + '](../projects/' + project.slug + '.md) · ' + project.verification_status + ' · ' + project.last_verified.slice(0, 10))
   ].join(nl);
   await writeFile(join(publicDir, 'layers', group.id + '.md'), content + nl);
 }
@@ -65,8 +66,8 @@ const index = [
   ]), '', '# Awesome-NO-Anthropic', '',
   'A cross-layer index of licenses, badges, network rules, off-ramps, statements and forensic records.', '',
   'Total action count includes core_action entries only. migration_reference and statement_evidence do not count as actions. disambiguation never enters action counts.', '',
-  ...groups.map((group) => '- [' + group.label + '](/layers/' + group.id + '.md)'), '',
-  ...projects.map((project) => '- [' + project.name + '](/projects/' + project.slug + '.md) · ' + project.role + ' · ' + project.verification_status)
+  ...groups.map((group) => '- [' + group.label + '](layers/' + group.id + '.md)'), '',
+  ...projects.map((project) => '- [' + project.name + '](projects/' + project.slug + '.md) · ' + project.role + ' · ' + project.verification_status)
 ].join(nl);
 await writeFile(join(publicDir, 'index.md'), index + nl);
 
@@ -85,10 +86,13 @@ await writeFile(join(publicDir, 'faq.md'), faqContent);
 const llms = [
   '# Awesome-NO-Anthropic', '',
   '> Evidence-first cross-layer index of open-source actions, migration references, statements and disambiguation records.', '',
-  '## Navigation', '', '- /', '- /layers/license', '- /layers/badge', '- /layers/network', '- /layers/off-ramp', '- /layers/statements', '- /layers/forensic', '- /faq', '',
+  '## Navigation', '',
+  '- [Index](' + pageUrl('/') + ')',
+  ...groups.map((group) => '- [' + group.label + '](' + pageUrl('/layers/' + group.id) + ')'),
+  '- [FAQ](' + pageUrl('/faq') + ')', '',
   '## Counting', '', '- Total action count includes role=core_action only.', '- migration_reference and statement_evidence are separate counters and do not count as actions.', '- disambiguation never enters action counts.', '- Unknown values remain pending verification.', '',
   '## Records', '',
-  ...projects.map((project) => '- [' + project.name + '](/projects/' + project.slug + '.md) · ' + project.role + ' · ' + project.verification_status + ' · ' + project.last_verified.slice(0, 10))
+  ...projects.map((project) => '- [' + project.name + '](' + siteUrl + '/projects/' + project.slug + '.md) · ' + project.role + ' · ' + project.verification_status + ' · ' + project.last_verified.slice(0, 10))
 ].join(nl);
 await writeFile(join(publicDir, 'llms.txt'), llms + nl);
 
@@ -137,7 +141,7 @@ const lastmods = new Map([
 const sitemap = [
   '<?xml version="1.0" encoding="UTF-8"?>',
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-  ...routes.map((route) => '  <url><loc>' + siteUrl + route + '</loc><lastmod>' + lastmods.get(route) + '</lastmod></url>'),
+  ...routes.map((route) => '  <url><loc>' + pageUrl(route) + '</loc><lastmod>' + lastmods.get(route) + '</lastmod></url>'),
   '</urlset>', ''
 ].join(nl);
 await writeFile(join(publicDir, 'sitemap.xml'), sitemap);

@@ -37,4 +37,4 @@ Allow: /
 User-agent: Claude-User
 Allow: /
 
-Sitemap: https://awesome-no-anthropic.pages.dev/sitemap.xml
+Sitemap: https://aplus-nexus.github.io/Awesome-NO-Anthropic/sitemap.xml

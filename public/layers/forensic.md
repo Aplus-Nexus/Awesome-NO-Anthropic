@@ -12,7 +12,7 @@ evidence_urls:
 
 Seed entries: 4
 
-- [tornikeo/declaude](/projects/tornikeo-declaude) · needs_verification · 2026-12-22
-- [coleam00/skills（honeytokens hook）](/projects/coleam00-skills-honeytokens) · disambiguation · 2026-12-22
-- [AnirudhDabas/scrubts](/projects/anirudhdabas-scrubts) · disambiguation · 2026-12-22
-- [KatsuJinCode/DeClaude](/projects/katsujincode-declaude) · disambiguation · 2026-12-22
+- [tornikeo/declaude](../projects/tornikeo-declaude.md) · needs_verification · 2026-12-22
+- [coleam00/skills（honeytokens hook）](../projects/coleam00-skills-honeytokens.md) · disambiguation · 2026-12-22
+- [AnirudhDabas/scrubts](../projects/anirudhdabas-scrubts.md) · disambiguation · 2026-12-22
+- [KatsuJinCode/DeClaude](../projects/katsujincode-declaude.md) · disambiguation · 2026-12-22

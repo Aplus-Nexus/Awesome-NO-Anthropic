@@ -12,9 +12,9 @@ evidence_urls:
 
 Seed entries: 6
 
-- [vectara/awesome-agent-failures（Anthropic 案例）](/projects/vectara-awesome-agent-failures-anthropic-case) · statement_evidence · 2026-12-22
-- [nirholas/fresh-start](/projects/nirholas-fresh-start) · statement_evidence · 2026-12-22
-- [员工联合声明（Pentagon 护栏）](/projects/employee-joint-statement-pentagon-safeguards) · statement_evidence · 2026-02-27
-- [美国众议院监督函（Casar）](/projects/casar-house-oversight-letter) · statement_evidence · 2026-08-10
-- [anthropics/rattle（PR #27 “No Thanks”）](/projects/anthropics-rattle-pr-27-no-thanks) · statement_evidence · 2026-12-21
-- [MisAnthropic Statement](/projects/misanthropic-statement) · statement_evidence · 2026-11-19
+- [vectara/awesome-agent-failures（Anthropic 案例）](../projects/vectara-awesome-agent-failures-anthropic-case.md) · statement_evidence · 2026-12-22
+- [nirholas/fresh-start](../projects/nirholas-fresh-start.md) · statement_evidence · 2026-12-22
+- [员工联合声明（Pentagon 护栏）](../projects/employee-joint-statement-pentagon-safeguards.md) · statement_evidence · 2026-02-27
+- [美国众议院监督函（Casar）](../projects/casar-house-oversight-letter.md) · statement_evidence · 2026-08-10
+- [anthropics/rattle（PR #27 “No Thanks”）](../projects/anthropics-rattle-pr-27-no-thanks.md) · statement_evidence · 2026-12-21
+- [MisAnthropic Statement](../projects/misanthropic-statement.md) · statement_evidence · 2026-11-19

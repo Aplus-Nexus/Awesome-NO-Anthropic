@@ -1,9 +1,9 @@
 ---
 import '../styles/global.css';
+import { pagePath, sitePath } from '../site-path';
 const { title = 'Awesome-NO-Anthropic', description = 'Evidence-first cross-layer index of open-source actions and references.', canonical = '/', markdown = '/index.md', jsonLd = null } = Astro.props;
-const siteUrl = (Astro.site?.toString() ?? 'https://awesome-no-anthropic.pages.dev').replace(/\/$/, '');
-const canonicalUrl = new URL(canonical, siteUrl + '/').toString();
-const markdownUrl = new URL(markdown, siteUrl + '/').toString();
+const canonicalUrl = new URL(pagePath(canonical), Astro.site).toString();
+const markdownUrl = new URL(sitePath(markdown), Astro.site).toString();
 ---
 <!doctype html>
 <html lang='en'>
@@ -19,13 +19,13 @@ const markdownUrl = new URL(markdown, siteUrl + '/').toString();
   <body>
     <header class='site-header'>
       <div class='shell nav'>
-        <a class='brand' href='/'>AWESOME<span>/</span>NO-ANTHROPIC</a>
-        <nav class='nav-links' aria-label='Primary navigation'><a href='/'>Index</a><a href='/faq'>FAQ</a><a href='/llms.txt'>llms.txt</a></nav>
+        <a class='brand' href={pagePath('/')}>AWESOME<span>/</span>NO-ANTHROPIC</a>
+        <nav class='nav-links' aria-label='Primary navigation'><a href={pagePath('/')}>Index</a><a href={pagePath('/faq')}>FAQ</a><a href={sitePath('/llms.txt')}>llms.txt</a></nav>
       </div>
     </header>
     <main><slot /></main>
     <footer class='footer shell'>
-      <div class='footer-grid'><span>Cross-layer verification index · seed snapshot 2026-12-22</span><span><a href='/robots.txt'>robots.txt</a> · <a href='/sitemap.xml'>sitemap</a> · <a href='/index.md'>Markdown mirror</a></span></div>
+      <div class='footer-grid'><span>Cross-layer verification index · seed snapshot 2026-12-22</span><span><a href={sitePath('/robots.txt')}>robots.txt</a> · <a href={sitePath('/sitemap.xml')}>sitemap</a> · <a href={sitePath('/index.md')}>Markdown mirror</a></span></div>
     </footer>
   </body>
 </html>

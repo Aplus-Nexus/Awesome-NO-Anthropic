@@ -12,6 +12,6 @@ evidence_urls:
 
 Seed entries: 3
 
-- [delip/declauded](/projects/delip-declauded) · needs_verification · 2026-12-22
-- [delip/autorubric](/projects/delip-autorubric) · confirmed_license · 2026-12-22
-- [OathAI.io](/projects/oathai) · needs_verification · 2026-12-22
+- [delip/declauded](../projects/delip-declauded.md) · needs_verification · 2026-12-22
+- [delip/autorubric](../projects/delip-autorubric.md) · confirmed_license · 2026-12-22
+- [OathAI.io](../projects/oathai.md) · needs_verification · 2026-12-22

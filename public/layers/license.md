@@ -12,9 +12,9 @@ evidence_urls:
 
 Seed entries: 6
 
-- [the-shop/mitnc](/projects/the-shop-mitnc) · needs_verification · 2026-12-21
-- [delip/autorubric](/projects/delip-autorubric) · confirmed_license · 2026-12-22
-- [OpenAgentsInc/openagents](/projects/openagentsinc-openagents) · confirmed_license · 2026-12-20
-- [manuelpaulo/awesome-mitnc](/projects/manuelpaulo-awesome-mitnc) · needs_verification · 2026-12-20
-- [oh-my-agent（.claude-plugin/directory/）](/projects/oh-my-agent-unverified-repo) · needs_verification · 2026-12-21
-- [llm.asm](/projects/llm-asm-unverified-repo) · needs_verification · 2026-12-21
+- [the-shop/mitnc](../projects/the-shop-mitnc.md) · needs_verification · 2026-12-21
+- [delip/autorubric](../projects/delip-autorubric.md) · confirmed_license · 2026-12-22
+- [OpenAgentsInc/openagents](../projects/openagentsinc-openagents.md) · confirmed_license · 2026-12-20
+- [manuelpaulo/awesome-mitnc](../projects/manuelpaulo-awesome-mitnc.md) · needs_verification · 2026-12-20
+- [oh-my-agent（.claude-plugin/directory/）](../projects/oh-my-agent-unverified-repo.md) · needs_verification · 2026-12-21
+- [llm.asm](../projects/llm-asm-unverified-repo.md) · needs_verification · 2026-12-21

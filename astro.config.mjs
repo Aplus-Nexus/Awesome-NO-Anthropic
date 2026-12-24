@@ -1,5 +1,9 @@
 import { defineConfig } from 'astro/config';
+import { basePath, siteUrl } from './site-config.mjs';
 
-const site = process.env.SITE_URL || 'https://awesome-no-anthropic.pages.dev';
-
-export default defineConfig({ site, output: 'static', trailingSlash: 'never' });
+export default defineConfig({
+  site: new URL(siteUrl).origin,
+  base: basePath || '/',
+  output: 'static',
+  trailingSlash: basePath ? 'always' : 'never'
+});

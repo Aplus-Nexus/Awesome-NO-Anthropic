@@ -4,14 +4,14 @@
 
 ## Navigation
 
-- /
-- /layers/license
-- /layers/badge
-- /layers/network
-- /layers/off-ramp
-- /layers/statements
-- /layers/forensic
-- /faq
+- [Index](https://aplus-nexus.github.io/Awesome-NO-Anthropic/)
+- [License](https://aplus-nexus.github.io/Awesome-NO-Anthropic/layers/license/)
+- [Badge](https://aplus-nexus.github.io/Awesome-NO-Anthropic/layers/badge/)
+- [Network](https://aplus-nexus.github.io/Awesome-NO-Anthropic/layers/network/)
+- [Off-ramp](https://aplus-nexus.github.io/Awesome-NO-Anthropic/layers/off-ramp/)
+- [Statements & evidence](https://aplus-nexus.github.io/Awesome-NO-Anthropic/layers/statements/)
+- [Forensic & disambiguation](https://aplus-nexus.github.io/Awesome-NO-Anthropic/layers/forensic/)
+- [FAQ](https://aplus-nexus.github.io/Awesome-NO-Anthropic/faq/)
 
 ## Counting
 
@@ -22,28 +22,28 @@
 
 ## Records
 
-- [the-shop/mitnc](/projects/the-shop-mitnc.md) · core_action · needs_verification · 2026-12-21
-- [delip/declauded](/projects/delip-declauded.md) · core_action · needs_verification · 2026-12-22
-- [delip/autorubric](/projects/delip-autorubric.md) · core_action · confirmed_license · 2026-12-22
-- [OathAI.io](/projects/oathai.md) · core_action · needs_verification · 2026-12-22
-- [OpenAgentsInc/openagents](/projects/openagentsinc-openagents.md) · core_action · confirmed_license · 2026-12-20
-- [LEXUGE/robotic](/projects/lexuge-robotic.md) · core_action · needs_verification · 2026-12-20
-- [manuelpaulo/awesome-mitnc](/projects/manuelpaulo-awesome-mitnc.md) · core_action · needs_verification · 2026-12-20
-- [tornikeo/declaude](/projects/tornikeo-declaude.md) · core_action · needs_verification · 2026-12-22
-- [xiaolai/anthropic-claude-surge-rules-set](/projects/xiaolai-anthropic-claude-surge-rules-set.md) · core_action · needs_verification · 2026-12-22
-- [Learnmore-smart/anthropic](/projects/learnmore-smart-anthropic.md) · core_action · needs_verification · 2026-12-22
-- [code-yeongyu/oh-my-openagent](/projects/code-yeongyu-oh-my-openagent.md) · migration_reference · needs_verification · 2026-12-22
-- [ChrisRomp/claude-code-to-copilot](/projects/chrisromp-claude-code-to-copilot.md) · migration_reference · needs_verification · 2026-09-11
-- [FlorianBruniaux/claude-code-ultimate-guide](/projects/florianbruniaux-claude-code-ultimate-guide.md) · migration_reference · needs_verification · 2026-11-25
-- [androidZzT/cc-statistics](/projects/androidzzt-cc-statistics.md) · migration_reference · needs_verification · 2026-07-07
-- [vectara/awesome-agent-failures（Anthropic 案例）](/projects/vectara-awesome-agent-failures-anthropic-case.md) · statement_evidence · statement_evidence · 2026-12-22
-- [nirholas/fresh-start](/projects/nirholas-fresh-start.md) · statement_evidence · statement_evidence · 2026-12-22
-- [员工联合声明（Pentagon 护栏）](/projects/employee-joint-statement-pentagon-safeguards.md) · statement_evidence · statement_evidence · 2026-02-27
-- [美国众议院监督函（Casar）](/projects/casar-house-oversight-letter.md) · statement_evidence · statement_evidence · 2026-08-10
-- [anthropics/rattle（PR #27 “No Thanks”）](/projects/anthropics-rattle-pr-27-no-thanks.md) · statement_evidence · statement_evidence · 2026-12-21
-- [MisAnthropic Statement](/projects/misanthropic-statement.md) · statement_evidence · statement_evidence · 2026-11-19
-- [oh-my-agent（.claude-plugin/directory/）](/projects/oh-my-agent-unverified-repo.md) · statement_evidence · needs_verification · 2026-12-21
-- [llm.asm](/projects/llm-asm-unverified-repo.md) · statement_evidence · needs_verification · 2026-12-21
-- [coleam00/skills（honeytokens hook）](/projects/coleam00-skills-honeytokens.md) · disambiguation · disambiguation · 2026-12-22
-- [AnirudhDabas/scrubts](/projects/anirudhdabas-scrubts.md) · disambiguation · disambiguation · 2026-12-22
-- [KatsuJinCode/DeClaude](/projects/katsujincode-declaude.md) · disambiguation · disambiguation · 2026-12-22
+- [the-shop/mitnc](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/the-shop-mitnc.md) · core_action · needs_verification · 2026-12-21
+- [delip/declauded](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/delip-declauded.md) · core_action · needs_verification · 2026-12-22
+- [delip/autorubric](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/delip-autorubric.md) · core_action · confirmed_license · 2026-12-22
+- [OathAI.io](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/oathai.md) · core_action · needs_verification · 2026-12-22
+- [OpenAgentsInc/openagents](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/openagentsinc-openagents.md) · core_action · confirmed_license · 2026-12-20
+- [LEXUGE/robotic](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/lexuge-robotic.md) · core_action · needs_verification · 2026-12-20
+- [manuelpaulo/awesome-mitnc](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/manuelpaulo-awesome-mitnc.md) · core_action · needs_verification · 2026-12-20
+- [tornikeo/declaude](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/tornikeo-declaude.md) · core_action · needs_verification · 2026-12-22
+- [xiaolai/anthropic-claude-surge-rules-set](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/xiaolai-anthropic-claude-surge-rules-set.md) · core_action · needs_verification · 2026-12-22
+- [Learnmore-smart/anthropic](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/learnmore-smart-anthropic.md) · core_action · needs_verification · 2026-12-22
+- [code-yeongyu/oh-my-openagent](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/code-yeongyu-oh-my-openagent.md) · migration_reference · needs_verification · 2026-12-22
+- [ChrisRomp/claude-code-to-copilot](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/chrisromp-claude-code-to-copilot.md) · migration_reference · needs_verification · 2026-09-11
+- [FlorianBruniaux/claude-code-ultimate-guide](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/florianbruniaux-claude-code-ultimate-guide.md) · migration_reference · needs_verification · 2026-11-25
+- [androidZzT/cc-statistics](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/androidzzt-cc-statistics.md) · migration_reference · needs_verification · 2026-07-07
+- [vectara/awesome-agent-failures（Anthropic 案例）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/vectara-awesome-agent-failures-anthropic-case.md) · statement_evidence · statement_evidence · 2026-12-22
+- [nirholas/fresh-start](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/nirholas-fresh-start.md) · statement_evidence · statement_evidence · 2026-12-22
+- [员工联合声明（Pentagon 护栏）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/employee-joint-statement-pentagon-safeguards.md) · statement_evidence · statement_evidence · 2026-02-27
+- [美国众议院监督函（Casar）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/casar-house-oversight-letter.md) · statement_evidence · statement_evidence · 2026-08-10
+- [anthropics/rattle（PR #27 “No Thanks”）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/anthropics-rattle-pr-27-no-thanks.md) · statement_evidence · statement_evidence · 2026-12-21
+- [MisAnthropic Statement](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/misanthropic-statement.md) · statement_evidence · statement_evidence · 2026-11-19
+- [oh-my-agent（.claude-plugin/directory/）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/oh-my-agent-unverified-repo.md) · statement_evidence · needs_verification · 2026-12-21
+- [llm.asm](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/llm-asm-unverified-repo.md) · statement_evidence · needs_verification · 2026-12-21
+- [coleam00/skills（honeytokens hook）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/coleam00-skills-honeytokens.md) · disambiguation · disambiguation · 2026-12-22
+- [AnirudhDabas/scrubts](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/anirudhdabas-scrubts.md) · disambiguation · disambiguation · 2026-12-22
+- [KatsuJinCode/DeClaude](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/katsujincode-declaude.md) · disambiguation · disambiguation · 2026-12-22
