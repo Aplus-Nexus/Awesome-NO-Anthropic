@@ -1,36 +1,42 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectStatus from '../../components/ProjectStatus.astro';
 import { pagePath } from '../../site-path';
 import projects from '../../data/projects.json';
 import groups from '../../../data/groups.json';
 export function getStaticPaths() { return projects.map((project) => ({ params: { slug: project.slug }, props: { project } })); }
 const { project } = Astro.props;
-const statusLabel = project.role === 'disambiguation' ? 'DISAMBIGUATION — NOT AN ACTION' : project.verification_status === 'confirmed_license' ? 'VERIFIED: LICENSE' : project.verification_status === 'readme_only' ? 'UNVERIFIED: README ONLY' : project.verification_status === 'statement_evidence' ? 'EVIDENCE: STATEMENT' : '待核验';
-const groupNames = project.action_type.map((id) => groups.find((group) => group.id === id)?.label ?? id);
-const jsonLd = { '@context': 'https://schema.org', '@type': project.repo_url.startsWith('https://github.com/') ? 'SoftwareSourceCode' : 'CreativeWork', name: project.name, codeRepository: project.repo_url, license: project.license, dateModified: project.last_verified.slice(0,10), description: project.summary };
+const related = groups.filter((group) => project.action_type.includes(group.id));
+const primary = project.repo_url.startsWith('https://') ? project.repo_url : null;
+const license = /^(N\/A|需要进一步验证|待核验)/.test(project.license) ? null : project.license;
+const roles: Record<string, string> = {
+  core_action: '社区行动', migration_reference: '迁移参考',
+  statement_evidence: '声明与事件', disambiguation: '消歧记录',
+};
+const jsonLd = {
+  '@context': 'https://schema.org', '@type': 'CreativeWork', name: project.name,
+  url: primary ?? project.evidence_url, dateModified: project.last_verified.slice(0,10), description: project.summary
+};
 ---
 <BaseLayout title={project.name} canonical={'/projects/' + project.slug} markdown={'/projects/' + project.slug + '.md'} description={project.summary} jsonLd={jsonLd}>
-  <section class='shell detail'>
-    <div class='detail-grid'>
-      <div>
-        <div class='eyebrow'>Project record · {project.role}</div>
-        <h1>{project.name}</h1>
-        <span class={'badge ' + (project.role === 'disambiguation' ? 'badge-disambiguation' : project.verification_status === 'confirmed_license' ? 'badge-confirmed' : project.verification_status === 'statement_evidence' ? 'badge-evidence' : 'badge-unverified')}>{statusLabel}</span>
-        <p class='detail-summary'>{project.summary}</p>
-        <dl class='evidence-box'>
-          <div class='fact'><dt>Action layers</dt><dd>{groupNames.join(' · ')}</dd></div>
-          <div class='fact'><dt>Role</dt><dd>{project.role}{project.role === 'migration_reference' || project.role === 'statement_evidence' ? ' · 不计入总行动数' : project.role === 'disambiguation' ? ' · 永不进入任何行动计数' : ''}</dd></div>
-          <div class='fact'><dt>License</dt><dd>{project.license}</dd></div>
-          <div class='fact'><dt>README visible notice</dt><dd>{project.readme_notice_visible === null ? '待核验' : project.readme_notice_visible ? 'Visible' : 'Not visible'}</dd></div>
-          <div class='fact'><dt>Declauded badge visible</dt><dd>{project.declauded_badge_visible === null ? '待核验' : project.declauded_badge_visible ? 'Visible' : 'Not visible'}</dd></div>
-          <div class='fact'><dt>Owner bulk re-sign count</dt><dd>{project.owner_bulk_relicense_count ?? '待核验'}</dd></div>
-          <div class='fact'><dt>Stars</dt><dd>{project.star_approx ?? '待核验'}</dd></div>
-          <div class='fact'><dt>Last verified</dt><dd>{project.last_verified}</dd></div>
-          <div class='fact'><dt>What this does not establish</dt><dd>{project.verification_note}</dd></div>
-        </dl>
-        <div class='evidence-list'><a class='evidence-link' href={project.repo_url} target='_blank' rel='noreferrer'>Primary project URL · {project.repo_url}</a><a class='evidence-link' href={project.evidence_url} target='_blank' rel='noreferrer'>Evidence URL · {project.evidence_url}</a></div>
-      </div>
-      <aside class='side-card'><h2>Verification boundary</h2><p>Status follows the blueprint seed record. Source files have not all been fetched into timestamped snapshots yet. Null visibility and owner-count fields remain pending verification.</p><p><a href={pagePath('/layers/' + project.action_type[0])}>Open the {groupNames[0]} layer</a></p></aside>
+  <article class='shell detail'>
+    <nav aria-label='所属分类'>{related.map((group) => <a href={pagePath('/layers/' + group.id)}>{group.label}</a>)}</nav>
+    <h1>{project.name}</h1>
+    <p>{project.summary}</p>
+    <div class='sources'>
+      <a href={project.evidence_url}>查看原始证据 ↗</a>
+      {primary && primary !== project.evidence_url && <a href={primary}>项目主页 ↗</a>}
     </div>
-  </section>
+    <dl>
+      <div><dt>分类</dt><dd>{roles[project.role]}</dd></div>
+      <div><dt>核验状态</dt><dd><ProjectStatus project={project} /></dd></div>
+      {license && <div><dt>许可</dt><dd>{license}</dd></div>}
+      {project.readme_notice_visible != null && <div><dt>README 声明</dt><dd>{project.readme_notice_visible ? '已显示' : '未显示'}</dd></div>}
+      {project.declauded_badge_visible != null && <div><dt>Declauded 徽章</dt><dd>{project.declauded_badge_visible ? '已显示' : '未显示'}</dd></div>}
+      {project.owner_bulk_relicense_count != null && <div><dt>批量换证数量</dt><dd>{project.owner_bulk_relicense_count}</dd></div>}
+      {project.repository_stars != null && <div><dt>核查时的 Stars</dt><dd>{project.repository_stars}</dd></div>}
+      <div><dt>核查日期</dt><dd><time datetime={project.last_verified}>{project.last_verified.slice(0,10)}</time></dd></div>
+      <div><dt>核查说明</dt><dd>{project.verification_note}</dd></div>
+    </dl>
+  </article>
 </BaseLayout>

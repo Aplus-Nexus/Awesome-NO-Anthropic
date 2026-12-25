@@ -16,4 +16,4 @@ evidence_urls:
 - License: LicenseRef-MITNC-1.0（媒体报道线索）
 - Verification note: 仓库 owner 与 URL 未验证，不计入总行动数。
 
-[Evidence](https://eu.36kr.com/en/p/4121205029212169)
+[来源](https://eu.36kr.com/en/p/4121205029212169) · [Awesome-NO-Anthropic](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)

@@ -6,27 +6,23 @@ import groups from '../../../data/groups.json';
 export function getStaticPaths() { return groups.map((group) => ({ params: { group: group.id }, props: { group } })); }
 const { group } = Astro.props;
 const items = projects.filter((project) => project.action_type.includes(group.id));
-const coreCount = items.filter((project) => project.role === 'core_action').length;
-const migrationCount = items.filter((project) => project.role === 'migration_reference').length;
-const statementCount = items.filter((project) => project.role === 'statement_evidence').length;
-const disambiguationCount = items.filter((project) => project.role === 'disambiguation').length;
 ---
 <BaseLayout title={group.label} canonical={'/layers/' + group.id} markdown={'/layers/' + group.id + '.md'} description={group.description}>
-  <section class='shell layer-intro'>
-    <div><div class='eyebrow'>Evidence layer · {items.length} records</div><h1>{group.label}</h1></div>
-    <div><p>{group.description}</p><p>{group.scope}</p><p><strong>{coreCount}</strong> core actions · <strong>{migrationCount}</strong> migration references · <strong>{statementCount}</strong> statement evidence · <strong>{disambiguationCount}</strong> disambiguation entries. Migration references and statement evidence do not count as total actions. Disambiguation never counts as an action.</p></div>
+  <section class='shell page-head'>
+    <h1>{group.label}</h1>
+    <p>{group.description}</p>
   </section>
   <section class='shell section' style='padding-top:10px'>
     <div class='filter-bar' data-project-filters>
-      <label>Verification status<select data-filter='status'><option value='all'>All statuses</option><option value='confirmed_license'>LICENSE confirmed</option><option value='readme_only'>README only</option><option value='needs_verification'>Pending verification</option><option value='statement_evidence'>Statement evidence</option><option value='disambiguation'>Disambiguation</option></select></label>
-      <label>README visibility<select data-filter='readme'><option value='all'>All states</option><option value='visible'>Visible</option><option value='hidden'>Not visible</option><option value='unknown'>Pending verification</option></select></label>
-      <label class='check-label'><input type='checkbox' data-filter='collapse-bulk' /> Fold confirmed bulk re-sign owners</label>
+      <label>核验状态<select data-filter='status'><option value='all'>全部</option><option value='confirmed_license'>已核对许可</option><option value='readme_only'>仅 README 声明</option><option value='needs_verification'>待核验</option><option value='statement_evidence'>声明</option><option value='disambiguation'>消歧</option></select></label>
+      <label>README 声明<select data-filter='readme'><option value='all'>全部</option><option value='visible'>已显示</option><option value='hidden'>未显示</option><option value='unknown'>待核验</option></select></label>
+      {items.some((item) => Number(item.owner_bulk_relicense_count) > 1) && <label class='check-label'><input type='checkbox' data-filter='collapse-bulk' /> 折叠已确认的批量换证项目</label>}
     </div>
-    <p class='result-count' data-result-count aria-live='polite'>Showing {items.length} of {items.length} records</p>
+    <p class='result-count' data-result-count aria-live='polite'>共 {items.length} 条</p>
     <div class='cards-list'>
       {items.map((project) => <ProjectRow project={project} />)}
     </div>
-    <noscript><p class='note'>All records are visible. Filters require JavaScript.</p></noscript>
+    <noscript><p class='note'>启用 JavaScript 后可以筛选条目。</p></noscript>
   </section>
   <script>
     const filterBar = document.querySelector<HTMLElement>('[data-project-filters]');
@@ -45,7 +41,7 @@ const disambiguationCount = items.filter((project) => project.role === 'disambig
         row.classList.toggle('is-hidden', !matches);
         visible += Number(matches);
       }
-      countNode.textContent = 'Showing ' + visible + ' of ' + rows.length + ' records';
+      countNode.textContent = '共 ' + visible + ' 条';
     };
     filterBar.addEventListener('change', updateRows);
   </script>

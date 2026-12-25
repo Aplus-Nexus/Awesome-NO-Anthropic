@@ -1,54 +1,46 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { pagePath } from '../site-path';
+import { pagePath, repositoryUrl } from '../site-path';
 import projects from '../data/projects.json';
 import groups from '../../data/groups.json';
-const core = projects.filter((project) => project.role === 'core_action');
-const migrations = projects.filter((project) => project.role === 'migration_reference');
-const statements = projects.filter((project) => project.role === 'statement_evidence');
+
 const siteUrl = new URL(pagePath('/'), Astro.site).toString();
-const counts = new Map(groups.map((group) => [group.id, projects.filter((project) => project.action_type.includes(group.id)).length]));
-const layerActions = new Map(groups.map((group) => [group.id, projects.filter((project) => project.action_type.includes(group.id) && project.role === 'core_action').length]));
+const policy = 'https://www.anthropic.com/news/expanding-safeguards-ai-research';
+const description = '开发者如何抵制 Anthropic 的研究限制？查阅 MITNC 许可、ClaudeBot 抓取规则、Declauded 声明与 Claude Code 迁移指南。';
 const recent = [...projects].sort((a, b) => b.last_verified.localeCompare(a.last_verified)).slice(0, 8);
 const jsonLd = { '@context': 'https://schema.org', '@graph': [
-  { '@type': 'WebSite', name: 'Awesome-NO-Anthropic', url: siteUrl },
-  { '@type': 'Organization', name: 'Awesome-NO-Anthropic', url: siteUrl },
-  { '@type': 'Dataset', name: 'Awesome-NO-Anthropic seed index', description: 'Cross-layer evidence index with explicit verification status and role-isolated counts.', dateModified: recent[0]?.last_verified.slice(0, 10) ?? '2026-12-22', variableMeasured: ['core_action', 'migration_reference', 'statement_evidence', 'disambiguation'] }
+  { '@type': 'WebSite', name: 'Awesome-NO-Anthropic', url: siteUrl, sameAs: repositoryUrl, inLanguage: 'zh-CN', description },
+  { '@type': 'Dataset', name: 'Awesome-NO-Anthropic', description, url: siteUrl,
+    dateModified: recent[0]?.last_verified.slice(0, 10),
+    distribution: { '@type': 'DataDownload', contentUrl: 'https://raw.githubusercontent.com/Aplus-Nexus/Awesome-NO-Anthropic/main/data/projects.json', encodingFormat: 'application/json' } }
 ] };
 ---
-<BaseLayout title='Evidence index' markdown='/index.md' jsonLd={jsonLd}>
+<BaseLayout title='抵制 Anthropic 的研究限制与 Claude 替代方案' description={description} jsonLd={jsonLd}>
   <section class='hero shell'>
-    <div><div class='eyebrow'>An evidence-first ecosystem index · 22 Dec 2026</div><h1>Track the<br />action. Check<br />the evidence.</h1><p class='hero-deck'>A cross-layer index of license changes, badges, network rules, migration paths and public evidence around the open-source response to Anthropic.</p></div>
-    <aside class='hero-side'><strong>{core.length}</strong><p>core actions in the seed set. Migration references and statements are counted separately.</p></aside>
-  </section>
-  <section class='section shell'>
-    <div class='section-head'><h2>Counts with scope</h2><p>Every number keeps its role. Unknown fields stay visible as pending verification.</p></div>
-    <div class='stat-grid'>
-      <div class='stat'><strong>{core.length}</strong><span>Total actions · core_action</span></div>
-      <div class='stat'><strong>{migrations.length}</strong><span>Migration references · not actions</span></div>
-      <div class='stat'><strong>{statements.length}</strong><span>Statement evidence · not actions</span></div>
-      <div class='stat'><strong>{projects.filter((project) => project.role === 'disambiguation').length}</strong><span>Disambiguation · excluded</span></div>
-    </div>
-    <p class='note' style='margin-top:18px'>“Total actions” counts only role=core_action. migration_reference and statement_evidence are separate counters and do not enter the total. disambiguation never enters any action count. Seed records do not include owner-level bulk-relicense totals, so that field remains pending verification.</p>
-  </section>
-  <section class='section shell'>
-    <div class='section-head'><h2>Six evidence layers</h2><p>Primary group is action_type. Cross-layer entries appear in each relevant layer and remain one action in the total.</p></div>
-    <div class='layer-grid'>
-      {groups.map((group, index) => <a class='layer-card' href={pagePath('/layers/' + group.id)}>
-        <div><span class='layer-index'>LAYER / {String(index + 1).padStart(2, '0')}</span><h3>{group.label}</h3><p>{group.description}</p></div>
-        <div class='layer-meta'><span>{counts.get(group.id)} seed entries</span><b>{layerActions.get(group.id)} actions</b></div>
-      </a>)}
+    <h1>反对 Anthropic 的<br />研究双重标准</h1>
+    <div>
+      <p><a href={policy}>Anthropic 宣布</a>，从下一款 Opus 开始，公众将无法用它开展大语言模型预训练研究。其内部研究模型不受这项限制。</p>
+      <a class='repo-name' href={repositoryUrl}>Aplus-Nexus/Awesome-NO-Anthropic <span aria-hidden='true'>↗</span></a>
     </div>
   </section>
+  <nav class='catalog shell' aria-label='按主题浏览'>
+    {groups.map((group) => <a href={pagePath('/layers/' + group.id)}>
+      <span>{group.label}</span>
+      <span class='entry-count'>{projects.filter((p) => p.action_type.includes(group.id)).length} 条</span>
+      <span aria-hidden='true'>↗</span>
+    </a>)}
+  </nav>
   <section class='directory'>
-    <div class='shell'><div class='section-head'><h2>Recent verification records</h2><p>Dates come from each record’s last_verified field. Null evidence fields display as pending verification.</p></div>
-      <div class='table-wrap'><table class='project-table'><thead><tr><th>Project</th><th>Role</th><th>Status</th><th>Last verified</th></tr></thead><tbody>
-        {recent.map((project) => <tr><td><a href={pagePath('/projects/' + project.slug)}>{project.name}</a></td><td class='mono'>{project.role}</td><td>{project.verification_status}</td><td class='mono'>{project.last_verified.slice(0, 10)}</td></tr>)}
-      </tbody></table></div>
+    <div class='shell'>
+      <div class='section-head'><h2>最近核查</h2><a href={repositoryUrl + '/issues/new'}>提交案例 ↗</a></div>
+      <ul class='recent-list'>
+        {recent.map((project) => <li>
+          <a href={pagePath('/projects/' + project.slug)}>
+            <span>{project.name}</span>
+            <time datetime={project.last_verified}>{project.last_verified.slice(0, 10)}</time>
+          </a>
+        </li>)}
+      </ul>
     </div>
-  </section>
-  <section class='section shell'>
-    <div class='section-head'><h2>Read the counting method</h2><p>LICENSE confirmation, public claims and event evidence remain distinct throughout the index.</p></div>
-    <div class='note'>A confirmed LICENSE status means a source LICENSE is cited as confirmed by the blueprint. This build has not yet fetched and snapshotted every source file. A README-only label is used for declaration-only evidence. “待核验” marks unresolved fields. The data pipeline is intended to refresh primary sources before the first live deployment.</div>
   </section>
 </BaseLayout>

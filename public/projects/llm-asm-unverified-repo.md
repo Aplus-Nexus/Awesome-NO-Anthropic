@@ -16,4 +16,4 @@ evidence_urls:
 - License: LicenseRef-MITNC-1.0（媒体报道线索）
 - Verification note: owner、仓库 URL 与 LICENSE 原文待核验，不计入总行动数。
 
-[Evidence](https://www.tasnimnews.ir/en/news/2026/12/21/3777823/open-source-community-strikes-back-at-anthropic-with-unprecedented-restrictions-targeting-claude)
+[来源](https://www.tasnimnews.ir/en/news/2026/12/21/3777823/open-source-community-strikes-back-at-anthropic-with-unprecedented-restrictions-targeting-claude) · [Awesome-NO-Anthropic](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)

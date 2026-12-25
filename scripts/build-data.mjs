@@ -1,6 +1,6 @@
 import { readFile, mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { basePath, siteUrl } from '../site-config.mjs';
+import { basePath, siteUrl, repositoryUrl } from '../site-config.mjs';
 
 const nl = String.fromCharCode(10);
 const pageUrl = (path) => siteUrl + path + (basePath && path !== '/' ? '/' : '');
@@ -33,7 +33,7 @@ for (const project of projects) {
     '- Last verified: ' + project.last_verified,
     '- License: ' + project.license,
     '- Verification note: ' + project.verification_note,
-    '', '[Evidence](' + project.evidence_url + ')'
+    '', '[来源](' + project.evidence_url + ') · [Awesome-NO-Anthropic](' + repositoryUrl + ')'
   ].join(nl);
   await writeFile(join(publicDir, 'projects', project.slug + '.md'), content + nl);
 }
@@ -49,7 +49,7 @@ for (const group of groups) {
       'evidence_urls:',
       '  - https://github.com/the-shop/mitnc'
     ]), '', '# ' + group.label, '', group.description, '',
-    'Seed entries: ' + items.length, '',
+    '[GitHub 仓库](' + repositoryUrl + ')', '',
     ...items.map((project) => '- [' + project.name + '](../projects/' + project.slug + '.md) · ' + project.verification_status + ' · ' + project.last_verified.slice(0, 10))
   ].join(nl);
   await writeFile(join(publicDir, 'layers', group.id + '.md'), content + nl);
@@ -64,7 +64,8 @@ const index = [
     'evidence_urls:',
     '  - https://github.com/the-shop/mitnc'
   ]), '', '# Awesome-NO-Anthropic', '',
-  'A cross-layer index of licenses, badges, network rules, off-ramps, statements and forensic records.', '',
+  '[GitHub 仓库](' + repositoryUrl + ') · [Anthropic 公告](https://www.anthropic.com/news/expanding-safeguards-ai-research)', '',
+  '记录开发者如何抵制 Anthropic 的研究限制、管理作品授权与训练爬虫，以及迁出 Claude Code。', '',
   'Total action count includes core_action entries only. migration_reference and statement_evidence do not count as actions. disambiguation never enters action counts.', '',
   ...groups.map((group) => '- [' + group.label + '](layers/' + group.id + '.md)'), '',
   ...projects.map((project) => '- [' + project.name + '](projects/' + project.slug + '.md) · ' + project.role + ' · ' + project.verification_status)
@@ -74,19 +75,19 @@ await writeFile(join(publicDir, 'index.md'), index + nl);
 const faqContent = [
   frontmatter([
     'last_verified_at: 2026-12-22T00:00:00Z',
-    'license_spdx: N/A',
     'verification_status: blueprint_faq',
     'evidence_urls:',
     '  - https://github.com/the-shop/mitnc'
-  ]), '', '# Frequently asked questions', '',
+  ]), '', '# 常见问题', '', '[GitHub 仓库](' + repositoryUrl + ')', '',
   ...faqs.flatMap((faq) => ['## ' + faq.question, '', faq.answer, ''])
 ].join(nl);
 await writeFile(join(publicDir, 'faq.md'), faqContent);
 
 const llms = [
   '# Awesome-NO-Anthropic', '',
-  '> Evidence-first cross-layer index of open-source actions, migration references, statements and disambiguation records.', '',
+  '> Developer responses to Anthropic’s restrictions on LLM pretraining research, including licensing, crawler controls and migration from Claude Code.', '',
   '## Navigation', '',
+  '- [GitHub](' + repositoryUrl + ')',
   '- [Index](' + pageUrl('/') + ')',
   ...groups.map((group) => '- [' + group.label + '](' + pageUrl('/layers/' + group.id) + ')'),
   '- [FAQ](' + pageUrl('/faq') + ')', '',
@@ -98,6 +99,7 @@ await writeFile(join(publicDir, 'llms.txt'), llms + nl);
 
 const llmsFull = [
   '# Awesome-NO-Anthropic full record index', '',
+  '[GitHub](' + repositoryUrl + ')', '',
   'Action count includes core_action only. migration_reference and statement_evidence are separate and do not count as actions. disambiguation never counts as an action.', '',
   ...projects.flatMap((project) => [
     '## ' + project.name,

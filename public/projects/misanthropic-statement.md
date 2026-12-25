@@ -16,4 +16,4 @@ evidence_urls:
 - License: N/A
 - Verification note: 独立声明原文 URL 待核验，不计入总行动数。
 
-[Evidence](https://cellcog.ai/blog/misanthropic-statement/)
+[来源](https://cellcog.ai/blog/misanthropic-statement/) · [Awesome-NO-Anthropic](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)

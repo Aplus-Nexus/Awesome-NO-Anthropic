@@ -1,7 +1,7 @@
 ---
-last_verified_at: 2026-12-22T00:00:00Z
+last_verified_at: 2026-12-24T10:42:26.108Z
 license_spdx: LicenseRef-MITNC-1.0
-verification_status: needs_verification
+verification_status: confirmed_license
 evidence_urls:
   - https://github.com/delip/declauded/blob/main/ADOPTERS.md
 ---
@@ -12,8 +12,8 @@ Declauded 徽章及采用者目录。
 
 - Role: core_action
 - Action layers: badge
-- Last verified: 2026-12-22T00:00:00Z
+- Last verified: 2026-12-24T10:42:26.108Z
 - License: LicenseRef-MITNC-1.0
 - Verification note: 待核验徽章资源、LICENSE 原文与采用者目录当前内容。
 
-[Evidence](https://github.com/delip/declauded/blob/main/ADOPTERS.md)
+[来源](https://github.com/delip/declauded/blob/main/ADOPTERS.md) · [Awesome-NO-Anthropic](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)

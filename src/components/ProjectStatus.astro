@@ -1,0 +1,11 @@
+---
+const { project } = Astro.props;
+const labels: Record<string, string> = {
+  confirmed_license: '已核对许可',
+  readme_only: '仅 README 声明',
+  statement_evidence: '声明',
+  disambiguation: '同名或无关项目',
+};
+const status = project.role === 'disambiguation' ? project.role : project.verification_status;
+---
+<span class='badge' data-status={status}>{labels[status] ?? '待核验'}</span>

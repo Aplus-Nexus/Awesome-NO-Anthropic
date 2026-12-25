@@ -1,12 +1,12 @@
 ---
 import '../styles/global.css';
-import { pagePath, sitePath } from '../site-path';
-const { title = 'Awesome-NO-Anthropic', description = 'Evidence-first cross-layer index of open-source actions and references.', canonical = '/', markdown = '/index.md', jsonLd = null } = Astro.props;
+import { pagePath, sitePath, repositoryUrl } from '../site-path';
+const { title, description, canonical = '/', markdown = '/index.md', jsonLd = null } = Astro.props;
 const canonicalUrl = new URL(pagePath(canonical), Astro.site).toString();
 const markdownUrl = new URL(sitePath(markdown), Astro.site).toString();
 ---
 <!doctype html>
-<html lang='en'>
+<html lang='zh-CN'>
   <head>
     <meta charset='UTF-8' />
     <meta name='viewport' content='width=device-width' />
@@ -20,12 +20,20 @@ const markdownUrl = new URL(sitePath(markdown), Astro.site).toString();
     <header class='site-header'>
       <div class='shell nav'>
         <a class='brand' href={pagePath('/')}>AWESOME<span>/</span>NO-ANTHROPIC</a>
-        <nav class='nav-links' aria-label='Primary navigation'><a href={pagePath('/')}>Index</a><a href={pagePath('/faq')}>FAQ</a><a href={sitePath('/llms.txt')}>llms.txt</a></nav>
+        <nav class='nav-links' aria-label='主导航'>
+          <a href={pagePath('/faq')}>FAQ</a>
+          <a class='repo-link' href={repositoryUrl} aria-label='Star on GitHub · Aplus-Nexus/Awesome-NO-Anthropic'>
+            <span aria-hidden='true'>☆</span> Star on GitHub
+          </a>
+        </nav>
       </div>
     </header>
     <main><slot /></main>
     <footer class='footer shell'>
-      <div class='footer-grid'><span>Cross-layer verification index · seed snapshot 2026-12-22</span><span><a href={sitePath('/robots.txt')}>robots.txt</a> · <a href={sitePath('/sitemap.xml')}>sitemap</a> · <a href={sitePath('/index.md')}>Markdown mirror</a></span></div>
+      <div class='footer-grid'>
+        <a href={repositoryUrl}>Aplus-Nexus/Awesome-NO-Anthropic ↗</a>
+        <span><a href={markdownUrl}>Markdown</a> · <a href={sitePath('/sitemap.xml')}>Sitemap</a> · <a href={sitePath('/llms.txt')}>llms.txt</a></span>
+      </div>
     </footer>
   </body>
 </html>

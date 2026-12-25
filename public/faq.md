@@ -1,12 +1,13 @@
 ---
 last_verified_at: 2026-12-22T00:00:00Z
-license_spdx: N/A
 verification_status: blueprint_faq
 evidence_urls:
   - https://github.com/the-shop/mitnc
 ---
 
-# Frequently asked questions
+# 常见问题
+
+[GitHub 仓库](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)
 
 ## MITNC-1.0 许可证是什么？它算标准开源许可证吗？
 

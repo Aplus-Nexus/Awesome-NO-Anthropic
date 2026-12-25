@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-22T00:00:00Z
+last_verified_at: 2026-12-24T10:42:26.108Z
 license_spdx: 需要进一步验证
 verification_status: needs_verification
 evidence_urls:
@@ -12,8 +12,8 @@ evidence_urls:
 
 - Role: core_action
 - Action layers: forensic, off-ramp
-- Last verified: 2026-12-22T00:00:00Z
+- Last verified: 2026-12-24T10:42:26.108Z
 - License: 需要进一步验证
 - Verification note: 待核验仓库内容与许可证。
 
-[Evidence](https://github.com/tornikeo/declaude)
+[来源](https://github.com/tornikeo/declaude) · [Awesome-NO-Anthropic](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)

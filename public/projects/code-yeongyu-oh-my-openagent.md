@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-22T00:00:00Z
+last_verified_at: 2026-12-24T10:42:26.108Z
 license_spdx: SUL-1.0
 verification_status: needs_verification
 evidence_urls:
@@ -12,8 +12,8 @@ evidence_urls:
 
 - Role: migration_reference
 - Action layers: off-ramp
-- Last verified: 2026-12-22T00:00:00Z
+- Last verified: 2026-12-24T10:42:26.108Z
 - License: SUL-1.0
 - Verification note: 不计入总行动数，待核验当前 Stars 与许可证。
 
-[Evidence](https://www.everydev.ai/tools/oh-my-openagent)
+[来源](https://www.everydev.ai/tools/oh-my-openagent) · [Awesome-NO-Anthropic](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)

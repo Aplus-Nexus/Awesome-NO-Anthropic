@@ -1,7 +1,7 @@
 ---
-last_verified_at: 2026-12-20T00:00:00Z
-license_spdx: 需要进一步验证
-verification_status: needs_verification
+last_verified_at: 2026-12-24T10:42:26.108Z
+license_spdx: LicenseRef-MITNC-1.0
+verification_status: confirmed_license
 evidence_urls:
   - https://github.com/manuelpaulo/awesome-mitnc
 ---
@@ -12,8 +12,8 @@ MITNC 采用者追踪索引。
 
 - Role: core_action
 - Action layers: license
-- Last verified: 2026-12-20T00:00:00Z
-- License: 需要进一步验证
+- Last verified: 2026-12-24T10:42:26.108Z
+- License: LicenseRef-MITNC-1.0
 - Verification note: 待核验当前 README、方法与数据时间。
 
-[Evidence](https://github.com/manuelpaulo/awesome-mitnc)
+[来源](https://github.com/manuelpaulo/awesome-mitnc) · [Awesome-NO-Anthropic](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)

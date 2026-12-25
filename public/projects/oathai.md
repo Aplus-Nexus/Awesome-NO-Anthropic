@@ -16,4 +16,4 @@ evidence_urls:
 - License: N/A（站点）
 - Verification note: 待核验当前 robots.txt 与网页徽章可见性。
 
-[Evidence](https://oathai.io/robots.txt)
+[来源](https://oathai.io/robots.txt) · [Awesome-NO-Anthropic](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)

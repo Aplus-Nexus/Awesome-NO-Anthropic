@@ -1,13 +1,11 @@
 ---
 import { pagePath } from '../site-path';
+import ProjectStatus from './ProjectStatus.astro';
 const { project } = Astro.props;
-const statusLabel = project.role === 'disambiguation' ? 'DISAMBIGUATION — NOT AN ACTION' : project.verification_status === 'confirmed_license' ? 'VERIFIED: LICENSE' : project.verification_status === 'readme_only' ? 'UNVERIFIED: README ONLY' : project.verification_status === 'statement_evidence' ? 'EVIDENCE: STATEMENT' : 'PENDING VERIFICATION';
-const statusClass = project.role === 'disambiguation' ? 'badge-disambiguation' : project.verification_status === 'confirmed_license' ? 'badge-confirmed' : project.verification_status === 'statement_evidence' ? 'badge-evidence' : 'badge-unverified';
 ---
-<article class='project-row' data-role={project.role} data-status={project.verification_status} data-readme={project.readme_notice_visible === true ? 'visible' : project.readme_notice_visible === false ? 'hidden' : 'unknown'} data-bulk={project.owner_bulk_relicense_count && project.owner_bulk_relicense_count > 1 ? 'yes' : 'unknown'}>
-  <div><h3><a href={pagePath('/projects/' + project.slug)}>{project.name}</a></h3><p>{project.summary}</p></div>
-  <div><span class={'badge ' + statusClass}>{statusLabel}</span></div>
-  <div class='mono'>{project.license}</div>
-  <div class='mono'>{project.last_verified.slice(0,10)}<br />{project.star_approx ?? '待核验'}</div>
-  <div><a class='mono' href={project.evidence_url} target='_blank' rel='noreferrer'>Evidence ↗</a></div>
+<article class='project-row' data-role={project.role} data-status={project.verification_status} data-readme={project.readme_notice_visible === true ? 'visible' : project.readme_notice_visible === false ? 'hidden' : 'unknown'} data-bulk={project.owner_bulk_relicense_count > 1 ? 'yes' : 'unknown'}>
+  <div><h2><a href={pagePath('/projects/' + project.slug)}>{project.name}</a></h2><p>{project.summary}</p></div>
+  <ProjectStatus project={project} />
+  <time datetime={project.last_verified}>{project.last_verified.slice(0,10)}</time>
+  <a href={project.evidence_url}>来源 ↗</a>
 </article>

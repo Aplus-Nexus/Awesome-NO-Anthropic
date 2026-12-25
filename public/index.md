@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-22T00:00:00Z
+last_verified_at: 2026-12-24T10:42:26.108Z
 license_spdx: mixed
 verification_status: seed_snapshot
 evidence_urls:
@@ -8,24 +8,26 @@ evidence_urls:
 
 # Awesome-NO-Anthropic
 
-A cross-layer index of licenses, badges, network rules, off-ramps, statements and forensic records.
+[GitHub 仓库](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic) · [Anthropic 公告](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+
+记录开发者如何抵制 Anthropic 的研究限制、管理作品授权与训练爬虫，以及迁出 Claude Code。
 
 Total action count includes core_action entries only. migration_reference and statement_evidence do not count as actions. disambiguation never enters action counts.
 
-- [License](layers/license.md)
-- [Badge](layers/badge.md)
-- [Network](layers/network.md)
-- [Off-ramp](layers/off-ramp.md)
-- [Statements & evidence](layers/statements.md)
-- [Forensic & disambiguation](layers/forensic.md)
+- [限制作品授权](layers/license.md)
+- [展示抵制徽章](layers/badge.md)
+- [管理爬虫访问](layers/network.md)
+- [迁出 Claude Code](layers/off-ramp.md)
+- [公开声明与事件](layers/statements.md)
+- [取证与同名辨析](layers/forensic.md)
 
-- [the-shop/mitnc](projects/the-shop-mitnc.md) · core_action · needs_verification
-- [delip/declauded](projects/delip-declauded.md) · core_action · needs_verification
+- [the-shop/mitnc](projects/the-shop-mitnc.md) · core_action · confirmed_license
+- [delip/declauded](projects/delip-declauded.md) · core_action · confirmed_license
 - [delip/autorubric](projects/delip-autorubric.md) · core_action · confirmed_license
 - [OathAI.io](projects/oathai.md) · core_action · needs_verification
 - [OpenAgentsInc/openagents](projects/openagentsinc-openagents.md) · core_action · confirmed_license
 - [LEXUGE/robotic](projects/lexuge-robotic.md) · core_action · needs_verification
-- [manuelpaulo/awesome-mitnc](projects/manuelpaulo-awesome-mitnc.md) · core_action · needs_verification
+- [manuelpaulo/awesome-mitnc](projects/manuelpaulo-awesome-mitnc.md) · core_action · confirmed_license
 - [tornikeo/declaude](projects/tornikeo-declaude.md) · core_action · needs_verification
 - [xiaolai/anthropic-claude-surge-rules-set](projects/xiaolai-anthropic-claude-surge-rules-set.md) · core_action · needs_verification
 - [Learnmore-smart/anthropic](projects/learnmore-smart-anthropic.md) · core_action · needs_verification

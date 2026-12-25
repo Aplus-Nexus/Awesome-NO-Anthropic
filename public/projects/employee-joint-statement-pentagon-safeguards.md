@@ -16,4 +16,4 @@ evidence_urls:
 - License: N/A
 - Verification note: 不计入总行动数。
 
-[Evidence](https://www.amazonclimatejustice.org/anthropic-statement)
+[来源](https://www.amazonclimatejustice.org/anthropic-statement) · [Awesome-NO-Anthropic](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)

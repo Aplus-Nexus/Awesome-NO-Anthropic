@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-22T00:00:00Z
+last_verified_at: 2026-12-24T10:42:26.108Z
 license_spdx: 需要进一步验证
 verification_status: disambiguation
 evidence_urls:
@@ -12,8 +12,8 @@ evidence_urls:
 
 - Role: disambiguation
 - Action layers: forensic
-- Last verified: 2026-12-22T00:00:00Z
+- Last verified: 2026-12-24T10:42:26.108Z
 - License: 需要进一步验证
 - Verification note: 消歧条目，永不进入行动计数。
 
-[Evidence](https://github.com/AnirudhDabas/scrubts)
+[来源](https://github.com/AnirudhDabas/scrubts) · [Awesome-NO-Anthropic](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)

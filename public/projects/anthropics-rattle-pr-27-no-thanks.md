@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-21T00:00:00Z
+last_verified_at: 2026-12-24T10:42:26.108Z
 license_spdx: N/A（事件）
 verification_status: statement_evidence
 evidence_urls:
@@ -12,8 +12,8 @@ evidence_urls:
 
 - Role: statement_evidence
 - Action layers: statements
-- Last verified: 2026-12-21T00:00:00Z
+- Last verified: 2026-12-24T10:42:26.108Z
 - License: N/A（事件）
 - Verification note: 不计入总行动数，反应数待核验原始 PR。
 
-[Evidence](https://cellcog.ai/blog/anthropic-blocks-claude-ai-research/)
+[来源](https://cellcog.ai/blog/anthropic-blocks-claude-ai-research/) · [Awesome-NO-Anthropic](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)

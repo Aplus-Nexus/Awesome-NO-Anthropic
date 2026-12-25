@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-22T00:00:00Z
+last_verified_at: 2026-12-24T10:42:26.108Z
 license_spdx: 需要进一步验证
 verification_status: needs_verification
 evidence_urls:
@@ -12,8 +12,8 @@ Anthropic/Claude 网络规则参考。
 
 - Role: core_action
 - Action layers: network
-- Last verified: 2026-12-22T00:00:00Z
+- Last verified: 2026-12-24T10:42:26.108Z
 - License: 需要进一步验证
 - Verification note: 待核验规则原文与 CIDR 来源。
 
-[Evidence](https://github.com/xiaolai/anthropic-claude-surge-rules-set)
+[来源](https://github.com/xiaolai/anthropic-claude-surge-rules-set) · [Awesome-NO-Anthropic](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)
