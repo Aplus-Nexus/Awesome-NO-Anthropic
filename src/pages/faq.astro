@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import faqs from '../../data/faq.json';
 const jsonLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((faq) => ({ '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer } })) };
 ---
-<BaseLayout title='FAQ' canonical='/faq' markdown='/faq.md' description='关于 MITNC-1.0、Declauded 徽章、Claude 爬虫和条目核查的常见问题。' jsonLd={jsonLd}>
+<BaseLayout title='FAQ' canonical='/faq' markdown='/faq.md' description='关于 MITNC-1.0、Declauded 徽章、Claude 爬虫、条目核查和访问统计的常见问题。' jsonLd={jsonLd}>
   <section class='shell page-head'><h1>常见问题</h1></section>
   <section class='shell section' style='padding-top:36px'><div class='faq-list'>
     {faqs.map((faq) => <details open><summary>{faq.question}</summary><div class='faq-answer'><p>{faq.answer}</p></div></details>)}

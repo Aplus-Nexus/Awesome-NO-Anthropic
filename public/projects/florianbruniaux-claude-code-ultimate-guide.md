@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-24T10:42:26.108Z
+last_verified_at: 2026-12-25T10:49:20.248Z
 license_spdx: 需要进一步验证
 verification_status: needs_verification
 evidence_urls:
@@ -12,7 +12,7 @@ evidence_urls:
 
 - Role: migration_reference
 - Action layers: off-ramp
-- Last verified: 2026-12-24T10:42:26.108Z
+- Last verified: 2026-12-25T10:49:20.248Z
 - License: 需要进一步验证
 - Verification note: 不计入总行动数，待核验当前章节和许可证。
 

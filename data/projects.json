@@ -8,16 +8,16 @@
     ],
     "role": "core_action",
     "license": "LicenseRef-MITNC-1.0",
-    "verification_status": "readme_only",
+    "verification_status": "confirmed_license",
     "readme_notice_visible": true,
     "declauded_badge_visible": false,
     "owner_bulk_relicense_count": null,
-    "last_verified": "2026-12-25T10:49:20.248Z",
+    "last_verified": "2026-12-26T01:37:09.030Z",
     "evidence_url": "https://github.com/the-shop/mitnc/blob/8dea197056e82416279401cd7223d6ff8ad0f198/versions/MITNC-1.0/LICENSE",
     "r2_snapshot_key": null,
     "star_approx": "~14,000–15,000+（2026-12-21 报道口径）",
     "summary": "MITNC-1.0 第 2 条将 Anthropic 及相关方列为排除对象。",
-    "verification_note": "抓取到的 LICENSE 原文未匹配 LicenseRef-MITNC-1.0，待人工复核。",
+    "verification_note": "此处引用的是 MITNC-1.0 归档原文，其他版本请单独核对。",
     "repository_default_branch": "main",
     "repository_pushed_at": "2026-12-24T14:35:25Z",
     "repository_stars": 24480,
@@ -26,7 +26,8 @@
       "checked_at": "2026-12-25T10:49:20.248Z",
       "repository": "fetched",
       "license": "fetched",
-      "readme": "fetched"
+      "readme": "fetched",
+      "archived_license_blob": "52c7eee9b8e8f71d992f3824ba33809580a2261d"
     }
   },
   {

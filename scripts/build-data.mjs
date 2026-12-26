@@ -74,7 +74,7 @@ await writeFile(join(publicDir, 'index.md'), index + nl);
 
 const faqContent = [
   frontmatter([
-    'last_verified_at: 2026-12-22T00:00:00Z',
+    'last_verified_at: 2026-12-26T01:36:36Z',
     'verification_status: blueprint_faq',
     'evidence_urls:',
     '  - https://github.com/the-shop/mitnc'
@@ -132,7 +132,7 @@ await writeFile(join(publicDir, 'robots.txt'), robots);
 const routes = ['/', '/faq', ...groups.map((group) => '/layers/' + group.id), ...projects.map((project) => '/projects/' + project.slug)];
 const lastmods = new Map([
   ['/', latestVerified.slice(0, 10)],
-  ['/faq', '2026-12-22'],
+  ['/faq', '2026-12-26'],
   ...groups.map((group) => {
     const items = projects.filter((project) => project.action_type.includes(group.id));
     const latest = items.map((project) => project.last_verified).sort().at(-1) ?? '2026-12-22';

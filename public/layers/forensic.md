@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-24T10:42:26.108Z
+last_verified_at: 2026-12-25T10:49:20.248Z
 license_spdx: mixed
 verification_status: seed_snapshot
 evidence_urls:
@@ -12,7 +12,7 @@ evidence_urls:
 
 [GitHub 仓库](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)
 
-- [tornikeo/declaude](../projects/tornikeo-declaude.md) · needs_verification · 2026-12-24
-- [coleam00/skills（honeytokens hook）](../projects/coleam00-skills-honeytokens.md) · disambiguation · 2026-12-24
-- [AnirudhDabas/scrubts](../projects/anirudhdabas-scrubts.md) · disambiguation · 2026-12-24
-- [KatsuJinCode/DeClaude](../projects/katsujincode-declaude.md) · disambiguation · 2026-12-24
+- [tornikeo/declaude](../projects/tornikeo-declaude.md) · needs_verification · 2026-12-25
+- [coleam00/skills（honeytokens hook）](../projects/coleam00-skills-honeytokens.md) · disambiguation · 2026-12-25
+- [AnirudhDabas/scrubts](../projects/anirudhdabas-scrubts.md) · disambiguation · 2026-12-25
+- [KatsuJinCode/DeClaude](../projects/katsujincode-declaude.md) · disambiguation · 2026-12-25

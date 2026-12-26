@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-24T10:42:26.108Z
+last_verified_at: 2026-12-25T10:49:20.248Z
 license_spdx: mixed
 verification_status: seed_snapshot
 evidence_urls:
@@ -12,8 +12,8 @@ evidence_urls:
 
 [GitHub 仓库](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)
 
-- [tornikeo/declaude](../projects/tornikeo-declaude.md) · needs_verification · 2026-12-24
-- [code-yeongyu/oh-my-openagent](../projects/code-yeongyu-oh-my-openagent.md) · needs_verification · 2026-12-24
+- [tornikeo/declaude](../projects/tornikeo-declaude.md) · needs_verification · 2026-12-25
+- [code-yeongyu/oh-my-openagent](../projects/code-yeongyu-oh-my-openagent.md) · needs_verification · 2026-12-25
 - [ChrisRomp/claude-code-to-copilot](../projects/chrisromp-claude-code-to-copilot.md) · needs_verification · 2026-09-11
-- [FlorianBruniaux/claude-code-ultimate-guide](../projects/florianbruniaux-claude-code-ultimate-guide.md) · needs_verification · 2026-12-24
-- [androidZzT/cc-statistics](../projects/androidzzt-cc-statistics.md) · needs_verification · 2026-12-24
+- [FlorianBruniaux/claude-code-ultimate-guide](../projects/florianbruniaux-claude-code-ultimate-guide.md) · needs_verification · 2026-12-25
+- [androidZzT/cc-statistics](../projects/androidzzt-cc-statistics.md) · needs_verification · 2026-12-25

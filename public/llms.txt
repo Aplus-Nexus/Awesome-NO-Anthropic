@@ -23,28 +23,28 @@
 
 ## Records
 
-- [the-shop/mitnc](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/the-shop-mitnc.md) · core_action · confirmed_license · 2026-12-24
-- [delip/declauded](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/delip-declauded.md) · core_action · confirmed_license · 2026-12-24
-- [delip/autorubric](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/delip-autorubric.md) · core_action · confirmed_license · 2026-12-24
+- [the-shop/mitnc](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/the-shop-mitnc.md) · core_action · confirmed_license · 2026-12-26
+- [delip/declauded](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/delip-declauded.md) · core_action · confirmed_license · 2026-12-25
+- [delip/autorubric](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/delip-autorubric.md) · core_action · confirmed_license · 2026-12-25
 - [OathAI.io](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/oathai.md) · core_action · needs_verification · 2026-12-22
-- [OpenAgentsInc/openagents](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/openagentsinc-openagents.md) · core_action · confirmed_license · 2026-12-24
-- [LEXUGE/robotic](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/lexuge-robotic.md) · core_action · needs_verification · 2026-12-24
-- [manuelpaulo/awesome-mitnc](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/manuelpaulo-awesome-mitnc.md) · core_action · confirmed_license · 2026-12-24
-- [tornikeo/declaude](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/tornikeo-declaude.md) · core_action · needs_verification · 2026-12-24
-- [xiaolai/anthropic-claude-surge-rules-set](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/xiaolai-anthropic-claude-surge-rules-set.md) · core_action · needs_verification · 2026-12-24
+- [OpenAgentsInc/openagents](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/openagentsinc-openagents.md) · core_action · confirmed_license · 2026-12-25
+- [LEXUGE/robotic](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/lexuge-robotic.md) · core_action · needs_verification · 2026-12-25
+- [manuelpaulo/awesome-mitnc](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/manuelpaulo-awesome-mitnc.md) · core_action · confirmed_license · 2026-12-25
+- [tornikeo/declaude](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/tornikeo-declaude.md) · core_action · needs_verification · 2026-12-25
+- [xiaolai/anthropic-claude-surge-rules-set](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/xiaolai-anthropic-claude-surge-rules-set.md) · core_action · needs_verification · 2026-12-25
 - [Learnmore-smart/anthropic](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/learnmore-smart-anthropic.md) · core_action · needs_verification · 2026-12-22
-- [code-yeongyu/oh-my-openagent](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/code-yeongyu-oh-my-openagent.md) · migration_reference · needs_verification · 2026-12-24
+- [code-yeongyu/oh-my-openagent](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/code-yeongyu-oh-my-openagent.md) · migration_reference · needs_verification · 2026-12-25
 - [ChrisRomp/claude-code-to-copilot](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/chrisromp-claude-code-to-copilot.md) · migration_reference · needs_verification · 2026-09-11
-- [FlorianBruniaux/claude-code-ultimate-guide](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/florianbruniaux-claude-code-ultimate-guide.md) · migration_reference · needs_verification · 2026-12-24
-- [androidZzT/cc-statistics](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/androidzzt-cc-statistics.md) · migration_reference · needs_verification · 2026-12-24
-- [vectara/awesome-agent-failures（Anthropic 案例）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/vectara-awesome-agent-failures-anthropic-case.md) · statement_evidence · statement_evidence · 2026-12-24
-- [nirholas/fresh-start](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/nirholas-fresh-start.md) · statement_evidence · statement_evidence · 2026-12-24
+- [FlorianBruniaux/claude-code-ultimate-guide](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/florianbruniaux-claude-code-ultimate-guide.md) · migration_reference · needs_verification · 2026-12-25
+- [androidZzT/cc-statistics](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/androidzzt-cc-statistics.md) · migration_reference · needs_verification · 2026-12-25
+- [vectara/awesome-agent-failures（Anthropic 案例）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/vectara-awesome-agent-failures-anthropic-case.md) · statement_evidence · statement_evidence · 2026-12-25
+- [nirholas/fresh-start](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/nirholas-fresh-start.md) · statement_evidence · statement_evidence · 2026-12-25
 - [员工联合声明（Pentagon 护栏）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/employee-joint-statement-pentagon-safeguards.md) · statement_evidence · statement_evidence · 2026-02-27
 - [美国众议院监督函（Casar）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/casar-house-oversight-letter.md) · statement_evidence · statement_evidence · 2026-08-10
-- [anthropics/rattle（PR #27 “No Thanks”）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/anthropics-rattle-pr-27-no-thanks.md) · statement_evidence · statement_evidence · 2026-12-24
+- [anthropics/rattle（PR #27 “No Thanks”）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/anthropics-rattle-pr-27-no-thanks.md) · statement_evidence · statement_evidence · 2026-12-25
 - [MisAnthropic Statement](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/misanthropic-statement.md) · statement_evidence · statement_evidence · 2026-11-19
 - [oh-my-agent（.claude-plugin/directory/）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/oh-my-agent-unverified-repo.md) · statement_evidence · needs_verification · 2026-12-21
 - [llm.asm](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/llm-asm-unverified-repo.md) · statement_evidence · needs_verification · 2026-12-21
-- [coleam00/skills（honeytokens hook）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/coleam00-skills-honeytokens.md) · disambiguation · disambiguation · 2026-12-24
-- [AnirudhDabas/scrubts](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/anirudhdabas-scrubts.md) · disambiguation · disambiguation · 2026-12-24
-- [KatsuJinCode/DeClaude](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/katsujincode-declaude.md) · disambiguation · disambiguation · 2026-12-24
+- [coleam00/skills（honeytokens hook）](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/coleam00-skills-honeytokens.md) · disambiguation · disambiguation · 2026-12-25
+- [AnirudhDabas/scrubts](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/anirudhdabas-scrubts.md) · disambiguation · disambiguation · 2026-12-25
+- [KatsuJinCode/DeClaude](https://aplus-nexus.github.io/Awesome-NO-Anthropic/projects/katsujincode-declaude.md) · disambiguation · disambiguation · 2026-12-25

@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-24T10:42:26.108Z
+last_verified_at: 2026-12-26T01:37:09.030Z
 license_spdx: mixed
 verification_status: seed_snapshot
 evidence_urls:

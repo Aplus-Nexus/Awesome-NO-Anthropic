@@ -26,5 +26,9 @@
   {
     "question": "本站如何核验真行动与仅口头表态？",
     "answer": "本站自动化脚本对收录条目执行多维核验：拉取仓库 LICENSE 原文确认排除条款与 SPDX 标识、检查 README 首屏是否可见声明或徽章、探测关联官网 robots.txt 与 HTTP 响应状态、统计同 owner 批量重签数量，并计划在 R2 留存带时间戳的原文快照供复查。当前种子阶段的空值会显示为待核验。"
+  },
+  {
+    "question": "本站如何统计访问量？",
+    "answer": "本项目通过 EMinder 统计页面路径和来源站点，用 IP 与浏览器信息生成的匿名摘要估算独立访客。统计脚本不使用 Cookie，不发送网址查询参数。启用 Do Not Track 或 Global Privacy Control 后，脚本会跳过统计。"
   }
 ]

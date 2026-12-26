@@ -14,6 +14,7 @@ const markdownUrl = new URL(sitePath(markdown), Astro.site).toString();
     <link rel='alternate' type='text/markdown' href={markdownUrl} />
     <link rel='canonical' href={canonicalUrl} />
     {jsonLd && <script type='application/ld+json' set:html={JSON.stringify(jsonLd)} />}
+    <script is:inline defer src={sitePath('/impact.js')}></script>
     <title>{title} · Awesome-NO-Anthropic</title>
   </head>
   <body>

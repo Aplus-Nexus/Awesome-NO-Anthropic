@@ -195,16 +195,24 @@ for (const project of projects) {
   if (project.star_approx === null || project.star_approx === '需要进一步验证') project.star_approx = repository.stargazers_count;
 
   const check = { checked_at: nowIso, repository: metadata.notModified ? 'not_modified' : 'fetched' };
-  const licenseEndpoint = endpoint + '/license?ref=' + encodeURIComponent(repository.default_branch);
-  const licenseResponse = await githubJson(licenseEndpoint, 'data/snapshots/' + project.slug + '/LICENSE.json');
+  // Check an explicitly cited historical license at that commit, independently of today's license.
+  const pinned = project.evidence_url?.startsWith(project.repo_url + '/blob/')
+    && project.evidence_url.slice(project.repo_url.length).match(/^\/blob\/([0-9a-f]{40})\/(versions\/[\w.-]+\/LICENSE)$/);
+  const licenseEndpoint = pinned
+    ? endpoint + '/contents/' + pinned[2] + '?ref=' + pinned[1]
+    : endpoint + '/license?ref=' + encodeURIComponent(repository.default_branch);
+  const snapshotBase = 'data/snapshots/' + project.slug + (pinned ? '/archived-LICENSE' : '/LICENSE');
+  const licenseResponse = await githubJson(licenseEndpoint, snapshotBase + '.json');
   const licenseText = licenseResponse.ok && licenseResponse.value ? decodeContent(licenseResponse.value) : null;
   if (licenseText) {
-    await saveSnapshot('data/snapshots/' + project.slug + '/LICENSE.txt', licenseText);
+    await saveSnapshot(snapshotBase + '.txt', licenseText);
     check.license = licenseResponse.notModified ? 'not_modified' : 'fetched';
+    if (pinned) check.archived_license_blob = licenseResponse.value.sha;
     if (!licenseResponse.notModified) stats.license_sources_fetched++;
     if (MITNC_LICENSE_RE.test(licenseText)) {
       project.license = 'LicenseRef-MITNC-1.0';
       if (project.role === 'core_action') project.verification_status = 'confirmed_license';
+      if (pinned) project.verification_note = '此处引用的是 MITNC-1.0 归档原文，其他版本请单独核对。';
     } else if (project.role === 'core_action' && project.license === 'LicenseRef-MITNC-1.0') {
       project.verification_status = 'needs_verification';
       project.verification_note = '抓取到的 LICENSE 原文未匹配 LicenseRef-MITNC-1.0，待人工复核。';
@@ -223,7 +231,7 @@ for (const project of projects) {
     if (!readmeResponse.notModified) stats.readme_sources_fetched++;
     project.readme_notice_visible = README_NOTICE_RE.test(excerpt);
     project.declauded_badge_visible = DECLAUDED_BADGE_RE.test(excerpt);
-    if (project.role === 'core_action' && !MITNC_LICENSE_RE.test(licenseText || '') && project.readme_notice_visible) {
+    if (project.role === 'core_action' && !pinned && !MITNC_LICENSE_RE.test(licenseText || '') && project.readme_notice_visible) {
       project.verification_status = 'readme_only';
     }
   } else {

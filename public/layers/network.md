@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-24T10:42:26.108Z
+last_verified_at: 2026-12-25T10:49:20.248Z
 license_spdx: mixed
 verification_status: seed_snapshot
 evidence_urls:
@@ -12,8 +12,8 @@ evidence_urls:
 
 [GitHub 仓库](https://github.com/Aplus-Nexus/Awesome-NO-Anthropic)
 
-- [delip/autorubric](../projects/delip-autorubric.md) · confirmed_license · 2026-12-24
+- [delip/autorubric](../projects/delip-autorubric.md) · confirmed_license · 2026-12-25
 - [OathAI.io](../projects/oathai.md) · needs_verification · 2026-12-22
-- [LEXUGE/robotic](../projects/lexuge-robotic.md) · needs_verification · 2026-12-24
-- [xiaolai/anthropic-claude-surge-rules-set](../projects/xiaolai-anthropic-claude-surge-rules-set.md) · needs_verification · 2026-12-24
+- [LEXUGE/robotic](../projects/lexuge-robotic.md) · needs_verification · 2026-12-25
+- [xiaolai/anthropic-claude-surge-rules-set](../projects/xiaolai-anthropic-claude-surge-rules-set.md) · needs_verification · 2026-12-25
 - [Learnmore-smart/anthropic](../projects/learnmore-smart-anthropic.md) · needs_verification · 2026-12-22

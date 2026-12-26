@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-24T10:42:26.108Z
+last_verified_at: 2026-12-26T01:37:09.030Z
 license_spdx: LicenseRef-MITNC-1.0
 verification_status: confirmed_license
 evidence_urls:
@@ -12,7 +12,7 @@ MITNC-1.0 第 2 条将 Anthropic 及相关方列为排除对象。
 
 - Role: core_action
 - Action layers: license
-- Last verified: 2026-12-24T10:42:26.108Z
+- Last verified: 2026-12-26T01:37:09.030Z
 - License: LicenseRef-MITNC-1.0
 - Verification note: 此处引用的是 MITNC-1.0 归档原文，其他版本请单独核对。
 

@@ -13,7 +13,8 @@ for (const agent of agents) {
     const header = html.match(/<header\b[^>]*>([\s\S]*?)<\/header>/i)?.[1] ?? '';
     const found = header.includes('href="' + repositoryUrl + '"') && header.includes('Star on GitHub')
       && html.includes('<h1') && (route !== '/' || html.includes('研究双重标准'));
-    const passed = response.status === 200 && found;
+    const tracker = new URL('impact.js', site);
+    const passed = response.status === 200 && found && html.includes('src="' + tracker.pathname + '"');
     console.log((passed ? 'PASS ' : 'FAIL ') + agent + ' ' + route + ' status=' + response.status + ' initial_html=' + found);
     if (!passed) failures++;
   }

@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-24T10:42:26.108Z
+last_verified_at: 2026-12-25T10:49:20.248Z
 license_spdx: 需要进一步验证
 verification_status: needs_verification
 evidence_urls:
@@ -12,7 +12,7 @@ evidence_urls:
 
 - Role: core_action
 - Action layers: network
-- Last verified: 2026-12-24T10:42:26.108Z
+- Last verified: 2026-12-25T10:49:20.248Z
 - License: 需要进一步验证
 - Verification note: 待核验规则文件、许可证和 Stars。
 

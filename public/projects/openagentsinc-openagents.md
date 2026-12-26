@@ -1,5 +1,5 @@
 ---
-last_verified_at: 2026-12-24T10:42:26.108Z
+last_verified_at: 2026-12-25T10:49:20.248Z
 license_spdx: LicenseRef-MITNC-1.0
 verification_status: confirmed_license
 evidence_urls:
@@ -12,7 +12,7 @@ evidence_urls:
 
 - Role: core_action
 - Action layers: license
-- Last verified: 2026-12-24T10:42:26.108Z
+- Last verified: 2026-12-25T10:49:20.248Z
 - License: LicenseRef-MITNC-1.0
 - Verification note: 待重新抓取 LICENSE 原文并补齐 README 可见性。
 
