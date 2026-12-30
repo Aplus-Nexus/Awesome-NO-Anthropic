@@ -1,10 +1,10 @@
 {
   "sources": {
     "https://api.github.com/repos/the-shop/mitnc": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"dbeb5755220511d3b5148e76ee414b2877639be80abbc5db9696b4d6d683f773\"",
-      "last_modified": "Tue, 29 Dec 2026 11:20:06 GMT",
+      "etag": "W/\"2f923ce39bf12eaafb0dd674c93666ea7c3d3f52979203bcae2222173dcff86e\"",
+      "last_modified": "Wed, 30 Dec 2026 10:53:07 GMT",
       "snapshot": "data/snapshots/the-shop-mitnc/repository.json"
     },
     "https://api.github.com/repos/the-shop/mitnc/license?ref=main": {
@@ -15,367 +15,367 @@
       "snapshot": "data/snapshots/the-shop-mitnc/LICENSE.json"
     },
     "https://api.github.com/repos/the-shop/mitnc/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"b50f19ce734c7a8f6c714d07540901e4ec671499\"",
       "last_modified": "Mon, 28 Dec 2026 10:53:04 GMT",
       "snapshot": "data/snapshots/the-shop-mitnc/README.json"
     },
     "https://api.github.com/repos/delip/declauded": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"5302b9311bf08544f3852472012776c224da177d956bc94f5d3261f8020a8ac0\"",
-      "last_modified": "Tue, 29 Dec 2026 03:03:40 GMT",
+      "etag": "W/\"b610cb594f7f97fead02156f3d410c84b39c4d33969784e8afcb3d510f0f234c\"",
+      "last_modified": "Wed, 30 Dec 2026 10:33:59 GMT",
       "snapshot": "data/snapshots/delip-declauded/repository.json"
     },
     "https://api.github.com/repos/delip/declauded/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"9992969efa910b364ef0156532996750c7dbc7e66a61d434978df0b5d339a89e\"",
+      "etag": "W/\"93f2aa8a62ab2027480fc1b15661305f20b638213696e54631e68314f8981482\"",
       "last_modified": "Sun, 20 Dec 2026 02:11:05 GMT",
       "snapshot": "data/snapshots/delip-declauded/LICENSE.json"
     },
     "https://api.github.com/repos/delip/declauded/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"a85ba7234c39971443a179fddc04c433b14df764\"",
       "last_modified": "Sun, 20 Dec 2026 02:11:05 GMT",
       "snapshot": "data/snapshots/delip-declauded/README.json"
     },
     "https://api.github.com/repos/delip/autorubric": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"76440f5287a609b7c178ec68c091d3b58180b73bdfac6ddba5ed80657555d7f0\"",
+      "etag": "W/\"78934fb7ed896167e67213ab0afd39fe9817f086476cdf7bf4ead4696caf8274\"",
       "last_modified": "Mon, 21 Dec 2026 22:32:02 GMT",
       "snapshot": "data/snapshots/delip-autorubric/repository.json"
     },
     "https://api.github.com/repos/delip/autorubric/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"11c461b27e695a84e487333fb3a3f830a92922793fdad2a8374055892fe51d30\"",
+      "etag": "W/\"5003039d931bfaf2ff7bec58349deb29755d3de50b9d639108270375b98fb303\"",
       "last_modified": "Thu, 24 Dec 2026 03:19:30 GMT",
       "snapshot": "data/snapshots/delip-autorubric/LICENSE.json"
     },
     "https://api.github.com/repos/delip/autorubric/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"ef070474e487745da5cb0c5c5d63f00a50d31546\"",
       "last_modified": "Thu, 24 Dec 2026 03:19:30 GMT",
       "snapshot": "data/snapshots/delip-autorubric/README.json"
     },
     "https://api.github.com/repos/OpenAgentsInc/openagents": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"6e8d99e1f70101651cba60eb55a93a3ae745787f4995b249977eb7f0aab9580d\"",
-      "last_modified": "Sun, 27 Dec 2026 02:43:11 GMT",
+      "etag": "W/\"030751519384333288f3ac9c792cd90c311b4ccbbbf2eb5c52d1e374f08325fd\"",
+      "last_modified": "Tue, 29 Dec 2026 22:05:27 GMT",
       "snapshot": "data/snapshots/openagentsinc-openagents/repository.json"
     },
     "https://api.github.com/repos/OpenAgentsInc/openagents/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"d44253285da9968fa5a3d6eee96d5b89ab653211936764874ad6a7ec3d403bfe\"",
-      "last_modified": "Tue, 29 Dec 2026 11:13:28 GMT",
+      "etag": "W/\"f329ee410f9d5c322f52b1aa4533e4f251656bc22662540ef212eff57e15d590\"",
+      "last_modified": "Wed, 30 Dec 2026 10:35:05 GMT",
       "snapshot": "data/snapshots/openagentsinc-openagents/LICENSE.json"
     },
     "https://api.github.com/repos/OpenAgentsInc/openagents/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
-      "status": 200,
-      "etag": "W/\"0f5b6115d2f03d53db27bb7f05ca37a60dcedea5\"",
-      "last_modified": "Tue, 29 Dec 2026 11:13:28 GMT",
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 304,
+      "etag": "\"0f5b6115d2f03d53db27bb7f05ca37a60dcedea5\"",
+      "last_modified": "Wed, 30 Dec 2026 10:35:05 GMT",
       "snapshot": "data/snapshots/openagentsinc-openagents/README.json"
     },
     "https://api.github.com/repos/LEXUGE/robotic": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"6bbe30debbb45630996adaa50a5842ab4af97ac25f91747f60f209db9fdd946d\"",
-      "last_modified": "Tue, 29 Dec 2026 08:58:53 GMT",
+      "etag": "W/\"ceba22be3bf95b361f9ddbb863f9cffa15ca4721502dc271a39142a958206105\"",
+      "last_modified": "Wed, 30 Dec 2026 05:16:23 GMT",
       "snapshot": "data/snapshots/lexuge-robotic/repository.json"
     },
     "https://api.github.com/repos/LEXUGE/robotic/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 404,
       "etag": null,
       "last_modified": null,
       "snapshot": "data/snapshots/lexuge-robotic/LICENSE.json"
     },
     "https://api.github.com/repos/LEXUGE/robotic/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"4c3e5e5ef3bfb8a65c5c7508f7bd13c78b5278f3\"",
       "last_modified": "Sun, 20 Dec 2026 19:26:22 GMT",
       "snapshot": "data/snapshots/lexuge-robotic/README.json"
     },
     "https://api.github.com/repos/manuelpaulo/awesome-mitnc": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"a5016ae6b17cf8cc083bcacd7909e10b0f6d721d1118f0dd915bc88d061d2a9c\"",
+      "etag": "W/\"36236123462dfbd93f03bd6ad7de874e4d896759cefe3a76dbf2416fbbdda304\"",
       "last_modified": "Mon, 28 Dec 2026 11:57:56 GMT",
       "snapshot": "data/snapshots/manuelpaulo-awesome-mitnc/repository.json"
     },
     "https://api.github.com/repos/manuelpaulo/awesome-mitnc/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"70c68000a889ba59cedd29c89ec18c92127b7f157bd34be837c05ff04483b04e\"",
+      "etag": "W/\"1aa20d445d870b0dc676965f1104283e76678fd20a986a689e7b80ad3501569a\"",
       "last_modified": "Sat, 26 Dec 2026 18:10:19 GMT",
       "snapshot": "data/snapshots/manuelpaulo-awesome-mitnc/LICENSE.json"
     },
     "https://api.github.com/repos/manuelpaulo/awesome-mitnc/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"569fd62cccc5cdd325b46b00ec0bcc6d5cd8f36b\"",
       "last_modified": "Sat, 26 Dec 2026 18:10:19 GMT",
       "snapshot": "data/snapshots/manuelpaulo-awesome-mitnc/README.json"
     },
     "https://api.github.com/repos/tornikeo/declaude": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"34612fb678ea7027b57db7e7282c447d0e8b55cec04a0dfc63275274e3d44a45\"",
-      "last_modified": "Tue, 29 Dec 2026 03:03:53 GMT",
+      "etag": "W/\"95190da550a15d019630bdf8d31957df5d776dbfa86bc724480ad9e0b4ebdbd6\"",
+      "last_modified": "Wed, 30 Dec 2026 07:43:53 GMT",
       "snapshot": "data/snapshots/tornikeo-declaude/repository.json"
     },
     "https://api.github.com/repos/tornikeo/declaude/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"459bdfd221551cdb99c3ccf9a4ad5b204349763475293d517cfd93298bb6f416\"",
+      "etag": "W/\"966c57867d97e31172e214efafa3b32b3f6075a191b49cc31adce46c1f079b1f\"",
       "last_modified": "Wed, 16 Dec 2026 13:16:15 GMT",
       "snapshot": "data/snapshots/tornikeo-declaude/LICENSE.json"
     },
     "https://api.github.com/repos/tornikeo/declaude/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"a2f66324780856e54093a2aa5b79894a940c0bda\"",
       "last_modified": "Wed, 16 Dec 2026 13:16:15 GMT",
       "snapshot": "data/snapshots/tornikeo-declaude/README.json"
     },
     "https://api.github.com/repos/xiaolai/anthropic-claude-surge-rules-set": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"abb2fd3d925f0245d9d13cb2e6f133e5a118beafe6bf19eb022aac69e7c7866b\"",
+      "etag": "W/\"808807597a89b9ab3dfb9bd10bc200ddb594ca9c10926560be72405ff82feec8\"",
       "last_modified": "Wed, 23 Dec 2026 06:20:19 GMT",
       "snapshot": "data/snapshots/xiaolai-anthropic-claude-surge-rules-set/repository.json"
     },
     "https://api.github.com/repos/xiaolai/anthropic-claude-surge-rules-set/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 404,
       "etag": null,
       "last_modified": null,
       "snapshot": "data/snapshots/xiaolai-anthropic-claude-surge-rules-set/LICENSE.json"
     },
     "https://api.github.com/repos/xiaolai/anthropic-claude-surge-rules-set/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"3a71678f5b14eebf26f2bc9e4616770d026c9342\"",
       "last_modified": "Tue, 14 Apr 2026 17:09:42 GMT",
       "snapshot": "data/snapshots/xiaolai-anthropic-claude-surge-rules-set/README.json"
     },
     "https://api.github.com/repos/Learnmore-smart/anthropic": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 404,
       "etag": null,
       "last_modified": null,
       "snapshot": "data/snapshots/learnmore-smart-anthropic/repository.json"
     },
     "https://api.github.com/repos/code-yeongyu/oh-my-openagent": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"b36eb8b3b0a07d9dbb912f1dd65ebe3b1ffb967d650f1645470db01bfc109061\"",
-      "last_modified": "Tue, 29 Dec 2026 09:58:09 GMT",
+      "etag": "W/\"cb0b76008acc399dd47de1a9554ec425ceba72d374f5b783a0ff2c79907026a7\"",
+      "last_modified": "Wed, 30 Dec 2026 10:13:24 GMT",
       "snapshot": "data/snapshots/code-yeongyu-oh-my-openagent/repository.json"
     },
     "https://api.github.com/repos/code-yeongyu/oh-my-openagent/license?ref=dev": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"862bca8904bde28d324c4667fee0fa3bddff88e6f3afab49f9150b496e460f0b\"",
-      "last_modified": "Tue, 29 Dec 2026 10:47:58 GMT",
+      "etag": "W/\"5c8be0c826734cd37258bb35667263a9b0ba4cf3c7205401ab486ef80da64b46\"",
+      "last_modified": "Wed, 30 Dec 2026 10:56:43 GMT",
       "snapshot": "data/snapshots/code-yeongyu-oh-my-openagent/LICENSE.json"
     },
     "https://api.github.com/repos/code-yeongyu/oh-my-openagent/readme?ref=dev": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"5068d77582c04f1ed624fc011975a51b34ebdaf9\"",
-      "last_modified": "Tue, 29 Dec 2026 10:47:58 GMT",
+      "last_modified": "Wed, 30 Dec 2026 10:56:43 GMT",
       "snapshot": "data/snapshots/code-yeongyu-oh-my-openagent/README.json"
     },
     "https://api.github.com/repos/FlorianBruniaux/claude-code-ultimate-guide": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"5f2c54284c134602de9ddcc3bb4524345218e7eecf2e41a34b53a84bfe18aff3\"",
-      "last_modified": "Tue, 29 Dec 2026 10:38:50 GMT",
+      "etag": "W/\"23db99aa04203b44e0489291284070c1c2324a11460bae3b7729e338427d773b\"",
+      "last_modified": "Wed, 30 Dec 2026 10:42:50 GMT",
       "snapshot": "data/snapshots/florianbruniaux-claude-code-ultimate-guide/repository.json"
     },
     "https://api.github.com/repos/FlorianBruniaux/claude-code-ultimate-guide/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"3599863cf22be8b646c5ecfb53b72428735008880c8c26fa16cc467ae8b9525a\"",
-      "last_modified": "Mon, 28 Dec 2026 16:35:44 GMT",
+      "etag": "W/\"5256249b2826426696296aa157249e8ba114a2e67baacc90932b60acd79566f7\"",
+      "last_modified": "Wed, 30 Dec 2026 10:52:47 GMT",
       "snapshot": "data/snapshots/florianbruniaux-claude-code-ultimate-guide/LICENSE.json"
     },
     "https://api.github.com/repos/FlorianBruniaux/claude-code-ultimate-guide/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"456bfc6d4710794a1f474cd1c4aeca1e3670abb2\"",
-      "last_modified": "Mon, 28 Dec 2026 16:35:44 GMT",
+      "last_modified": "Wed, 30 Dec 2026 10:52:47 GMT",
       "snapshot": "data/snapshots/florianbruniaux-claude-code-ultimate-guide/README.json"
     },
     "https://api.github.com/repos/androidZzT/cc-statistics": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"20ef104946bab07cd606f7caf77eef38a849a4e89dae9437f2ea445b5c0ce0af\"",
+      "etag": "W/\"372bdbcbd474b37053678a79ae367c019f9d21cb0cb55af3f4180c1781fe832c\"",
       "last_modified": "Fri, 25 Dec 2026 03:49:13 GMT",
       "snapshot": "data/snapshots/androidzzt-cc-statistics/repository.json"
     },
     "https://api.github.com/repos/androidZzT/cc-statistics/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"8984db241ef6949b36aac65c567ebff62a3220eff685fe93ea5f07a3cf3ba19e\"",
+      "etag": "W/\"ecef8cd6ded6c0fbb776b1f10a4a18a769ccaafa9e3ab166ac65a0a84a9ba7f7\"",
       "last_modified": "Fri, 25 Dec 2026 02:49:05 GMT",
       "snapshot": "data/snapshots/androidzzt-cc-statistics/LICENSE.json"
     },
     "https://api.github.com/repos/androidZzT/cc-statistics/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"74947f3560c5c9889fd17c23d2885ac9792daa10\"",
       "last_modified": "Fri, 25 Dec 2026 02:49:05 GMT",
       "snapshot": "data/snapshots/androidzzt-cc-statistics/README.json"
     },
     "https://api.github.com/repos/vectara/awesome-agent-failures": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"12b9a02cd09c450158f2f7e39e25ff481c14d4a367f4874779db8b8e4c9ba8b8\"",
+      "etag": "W/\"51ebd12f1b81806a9e312efb4519afcf25fa9535386227654f9ea05b1b54c785\"",
       "last_modified": "Wed, 16 Dec 2026 03:45:57 GMT",
       "snapshot": "data/snapshots/vectara-awesome-agent-failures-anthropic-case/repository.json"
     },
     "https://api.github.com/repos/vectara/awesome-agent-failures/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"aef57afd6463f2367d094a1a3765c44fc087967e5fc8807950836f5312955c12\"",
+      "etag": "W/\"430c2c0746f50d7ab9eaa4d309146b839321d8b1c0da67e75c7cbeff63dc223e\"",
       "last_modified": "Fri, 30 Oct 2026 02:40:59 GMT",
       "snapshot": "data/snapshots/vectara-awesome-agent-failures-anthropic-case/LICENSE.json"
     },
     "https://api.github.com/repos/vectara/awesome-agent-failures/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"560f4e7bded92df132020df79b0593848d4fe570\"",
       "last_modified": "Fri, 30 Oct 2026 02:40:59 GMT",
       "snapshot": "data/snapshots/vectara-awesome-agent-failures-anthropic-case/README.json"
     },
     "https://api.github.com/repos/nirholas/fresh-start": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"6239eb80fa4cea3ee37da363c4a203ee2caa305b8eb1470ca2dda836825f95ea\"",
-      "last_modified": "Tue, 29 Dec 2026 08:12:37 GMT",
+      "etag": "W/\"0ed56033ae586ff9f81ba78c8ce9d94fe7aedb748d2d9f2dd2d93bfbdd716960\"",
+      "last_modified": "Wed, 30 Dec 2026 10:05:21 GMT",
       "snapshot": "data/snapshots/nirholas-fresh-start/repository.json"
     },
     "https://api.github.com/repos/nirholas/fresh-start/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"9ace3e23089c8ceb31d03616e223f9dcb48ba748bdeb8cf5d513a89340d87891\"",
+      "etag": "W/\"19a2b83bdcff41f9320ca6f9b458f2b278b5a68b8e8624b9be71bd9449c67d09\"",
       "last_modified": "Thu, 10 Dec 2026 09:02:24 GMT",
       "snapshot": "data/snapshots/nirholas-fresh-start/LICENSE.json"
     },
     "https://api.github.com/repos/nirholas/fresh-start/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"8e9eff54c1dae61192d474b80a8098a6c0686eff\"",
       "last_modified": "Thu, 10 Dec 2026 09:02:24 GMT",
       "snapshot": "data/snapshots/nirholas-fresh-start/README.json"
     },
     "https://api.github.com/repos/anthropics/rattle": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"e18ee8699292b916b704ae4f0603b6f9bc612d23a9f4f14ec644ead510173043\"",
-      "last_modified": "Tue, 29 Dec 2026 11:17:12 GMT",
+      "etag": "W/\"1465d6feb89f57565fdad09d2105d3e9d4df024681cc2106d7d23d77b3175bf5\"",
+      "last_modified": "Wed, 30 Dec 2026 10:56:24 GMT",
       "snapshot": "data/snapshots/anthropics-rattle-pr-27-no-thanks/repository.json"
     },
     "https://api.github.com/repos/anthropics/rattle/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"f607d54813340012d99aac9dd4e9078376d2ccf458fdbaddb7aaf134598fa762\"",
+      "etag": "W/\"5e257fb0f6329d3d6a4e25b43de5670263cad4196ff240a72d090444837a85f3\"",
       "last_modified": "Thu, 17 Dec 2026 18:59:25 GMT",
       "snapshot": "data/snapshots/anthropics-rattle-pr-27-no-thanks/LICENSE.json"
     },
     "https://api.github.com/repos/anthropics/rattle/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"5577fa036f0353fc485451c99d62ad8ed332d6de\"",
       "last_modified": "Thu, 17 Dec 2026 18:59:25 GMT",
       "snapshot": "data/snapshots/anthropics-rattle-pr-27-no-thanks/README.json"
     },
     "https://api.github.com/repos/coleam00/skills": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"8b79575436dcc28f745e25167c06f0d061dcb123e6a1a6fdedf4a856eac8ff21\"",
-      "last_modified": "Sun, 27 Dec 2026 14:01:37 GMT",
+      "etag": "W/\"e2ed12f6863128748cbec4b29721fb3bdc2bd000a8488b0fd274bc6d57c00cb6\"",
+      "last_modified": "Tue, 29 Dec 2026 20:31:20 GMT",
       "snapshot": "data/snapshots/coleam00-skills-honeytokens/repository.json"
     },
     "https://api.github.com/repos/coleam00/skills/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"1b0e0c88fde1836f398aa2b70821522b532b2b3842516a5d76028e1fef02d094\"",
+      "etag": "W/\"f1382cf2e2e37db1733588913008988616b2b856793082248d80be7c87174613\"",
       "last_modified": "Wed, 16 Dec 2026 22:32:35 GMT",
       "snapshot": "data/snapshots/coleam00-skills-honeytokens/LICENSE.json"
     },
     "https://api.github.com/repos/coleam00/skills/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"05f42e60e4f343af97a0db73f9396ac0aa8c528e\"",
       "last_modified": "Wed, 16 Dec 2026 22:32:35 GMT",
       "snapshot": "data/snapshots/coleam00-skills-honeytokens/README.json"
     },
     "https://api.github.com/repos/AnirudhDabas/scrubts": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"7cef754e2c24368081e958092b475e87f9cfb79b33e0fa8e7d92cc4445efa1b0\"",
+      "etag": "W/\"b8f1c067f960424d8b35f8b34169277b0aae7c604be46ac0e22b53a152ef172d\"",
       "last_modified": "Sun, 16 Aug 2026 21:22:42 GMT",
       "snapshot": "data/snapshots/anirudhdabas-scrubts/repository.json"
     },
     "https://api.github.com/repos/AnirudhDabas/scrubts/license?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"ad4bb601f509eeb9ea5a634ba0a7941be7d3a64d88c2fc02613ea114d39ff187\"",
+      "etag": "W/\"0db17412acad5db96237ac6fc14108b25f5f81c5343189a65365c0ac6e7c4bbd\"",
       "last_modified": "Sat, 15 Aug 2026 23:34:07 GMT",
       "snapshot": "data/snapshots/anirudhdabas-scrubts/LICENSE.json"
     },
     "https://api.github.com/repos/AnirudhDabas/scrubts/readme?ref=main": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"a8a09eec22d7bfa7e64b6ce440b226a72b44ec9d\"",
       "last_modified": "Sat, 15 Aug 2026 23:34:07 GMT",
       "snapshot": "data/snapshots/anirudhdabas-scrubts/README.json"
     },
     "https://api.github.com/repos/KatsuJinCode/DeClaude": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"15d04b2247a79b4336f353b219b659a32cf547c2e606598164cbf98c4524250f\"",
+      "etag": "W/\"8341fe7a53a96c50b735b81a533bf4e30c424193e6f25acd6e83cff453cf320f\"",
       "last_modified": "Sun, 20 Dec 2026 14:08:45 GMT",
       "snapshot": "data/snapshots/katsujincode-declaude/repository.json"
     },
     "https://api.github.com/repos/KatsuJinCode/DeClaude/license?ref=master": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"4c3d5a6f88a70ec478e365efd38cd085b3c0b49ea53b2c6f97e9938b8008f979\"",
+      "etag": "W/\"297791cc7c802724610d792d8df98f3c44873a2c3e6385a7957e85d09f950124\"",
       "last_modified": "Wed, 24 Dec 2025 16:07:31 GMT",
       "snapshot": "data/snapshots/katsujincode-declaude/LICENSE.json"
     },
     "https://api.github.com/repos/KatsuJinCode/DeClaude/readme?ref=master": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"14f22b64f4bf98f8f58900931f7158a1c5550691\"",
       "last_modified": "Wed, 24 Dec 2025 16:07:31 GMT",
       "snapshot": "data/snapshots/katsujincode-declaude/README.json"
     },
     "https://raw.githubusercontent.com/delip/declauded/main/ADOPTERS.md": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "W/\"4a8828922cb464d963ff671141b3f44a3f7988d7a41ee7765c870c4e8529f5e8\"",
       "last_modified": null,
       "snapshot": "data/snapshots/delip-declauded/ADOPTERS.md"
     },
     "https://api.github.com/repos/LEXUGE/robotic/git/trees/main?recursive=1": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
-      "etag": "W/\"753a85ac9139f0f4fee2e4f0dc07262782cdfb597af25ec1fbfb969b9b2fc3b5\"",
-      "last_modified": "Tue, 29 Dec 2026 08:58:53 GMT",
+      "etag": "W/\"f2bfae2449902d21580e297c5babf9e00d0482f5672cc3d4dbc061f329712824\"",
+      "last_modified": "Wed, 30 Dec 2026 05:16:23 GMT",
       "snapshot": "data/snapshots/LEXUGE-robotic/tree.json"
     },
     "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-11-24..2026-12-24%20stars%3A0..9&per_page=100&page=1": {
@@ -589,7 +589,7 @@
       "snapshot": null
     },
     "https://api.github.com/repos/the-shop/mitnc/contents/versions/MITNC-1.0/LICENSE?ref=8dea197056e82416279401cd7223d6ff8ad0f198": {
-      "checked_at": "2026-12-29T11:21:00.811Z",
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 304,
       "etag": "\"52c7eee9b8e8f71d992f3824ba33809580a2261d\"",
       "last_modified": "Thu, 24 Dec 2026 14:21:39 GMT",
@@ -1010,6 +1010,111 @@
     },
     "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-07-02..2026-09-29%20stars%3A1000..999999&per_page=100&page=1": {
       "checked_at": "2026-12-29T11:21:00.811Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-11-30..2026-12-30%20stars%3A0..9&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-11-30..2026-12-30%20stars%3A10..49&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-11-30..2026-12-30%20stars%3A50..199&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-11-30..2026-12-30%20stars%3A200..999&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-11-30..2026-12-30%20stars%3A1000..999999&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-10-01..2026-11-29%20stars%3A0..9&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-10-01..2026-11-29%20stars%3A10..49&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-10-01..2026-11-29%20stars%3A50..199&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-10-01..2026-11-29%20stars%3A200..999&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-10-01..2026-11-29%20stars%3A1000..999999&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-07-03..2026-09-30%20stars%3A0..9&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-07-03..2026-09-30%20stars%3A10..49&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-07-03..2026-09-30%20stars%3A50..199&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-07-03..2026-09-30%20stars%3A200..999&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
+      "status": 200,
+      "etag": null,
+      "last_modified": null,
+      "snapshot": null
+    },
+    "https://api.github.com/search/repositories?q=LicenseRef-MITNC-1.0%20pushed%3A2026-07-03..2026-09-30%20stars%3A1000..999999&per_page=100&page=1": {
+      "checked_at": "2026-12-30T10:57:02.392Z",
       "status": 200,
       "etag": null,
       "last_modified": null,
